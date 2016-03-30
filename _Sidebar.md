@@ -1,2 +1,1 @@
-* [ROS](https://ros.org)
-*
+* [ROS](http://ros.org)
