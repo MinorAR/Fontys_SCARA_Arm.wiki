@@ -16,16 +16,50 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 
 [Source](http://rosindustrial.org/news/2016/1/13/3d-camera-survey)
 ## Comparison
-|Image:|![ASUS® XtionPro™ Live](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/5699636e1c121004ba2524be/1452893039087/?format=100w)|![Microsoft® Kinect™ 2.0](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/56996b391a5203aa7d499cb8/1452895036930/?format=100w)|![Stereolabs® ZED™](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/569d37dd3b0be35eb45deb7d/1453144045683/?format=100w)|
---- | --- | --- |
+### Asus XtionPro Live
+![ASUS® XtionPro™ Live](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/5699636e1c121004ba2524be/1452893039087/?format=200w)
 
-|Type:| Structured light | Time of flight | Embedded stereo |
-|Depth Range:| 0.8 to 3.5 m | 0.5 to 4.5 m | 1.5 to 20 m |
-|3D Resolution:| 640 x 480 |  512 x 424 | 2208 x 1242 max |
-|RGB Resolution:| 1280 x 1024 |  1920 x 1080 | 2208 x 1242 max |
-|Frame Rate:| 30 | 30 |  15 fps at max res, 120 fps at VGA res. |
-|fps Latency:| ~1.5 frames | 20 ms minimum | 1 frame |
-|FOV:| 58° H, 45° V |  70° H, 60° V | 96° H, 54° V |
-|Physical dims:| ~180x40x25 mm (head) | ~250x70x45 mm (head) | 175x30x33 mm |
-|Interface:| USB 2.0 | USB 3.0 |  USB 3.0 |
-|Notes:| Similar internals to the Xbox Kinect 1.0.| Latency is multiple frames. Active cooling. | Latency not confirmed. |
+| Info | Data |
+| --- | --- |
+| Type: | Structured light | 
+| Depth Range: | 0.8 to 3.5 m |
+| 3D Resolution: | 640 x 480 | 
+| RGB Resolution: | 1280 x 1024 |  
+| Frame Rate: | 30 |
+| fps Latency: | ~1.5 frames | 
+| FOV: | 58° H, 45° V |  
+| Physical dims: | ~180x40x25 mm (head) | 
+| Interface: | USB 2.0 |
+| Notes: | Similar internals to the Xbox Kinect 1.0. |
+
+### Microsoft Kinect 2.0
+![Microsoft® Kinect™ 2.0](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/56996b391a5203aa7d499cb8/1452895036930/?format=200w)
+
+| Info | Data |
+| --- | --- | 
+| Type: | Time of flight | 
+| Depth Range: | 0.5 to 4.5 m | 
+| 3D Resolution: |  512 x 424 | 
+| RGB Resolution: |  1920 x 1080 | 
+| Frame Rate: | 30 |  
+| fps Latency: | 20 ms minimum | 
+| FOV: |  70° H, 60° V | 
+| Physical dims: | ~250x70x45 mm (head) |
+| Interface: | USB 3.0 |
+| Notes: |  Latency with ROS is multiple frames. Active cooling. | 
+
+### Stereolabs ZED
+![Stereolabs® ZED™](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/569d37dd3b0be35eb45deb7d/1453144045683/?format=200w)
+
+| Info | Data |
+| --- | --- | 
+| Type: | Embedded stereo |
+| Depth Range: | 1.5 to 20 m |
+| 3D Resolution: | 2208 x 1242 max |
+| RGB Resolution: | 2208 x 1242 max |
+| Frame Rate: | 15 fps at max res, 120 fps at VGA res. |
+| fps Latency: | 1 frame |
+| FOV: | 96° H, 54° V |
+| Physical dims: | 175x30x33 mm |
+| Interface: | USB 3.0 |
+| Notes: | Latency not confirmed. |
