@@ -22,9 +22,9 @@ The division of tasks is as follows:
 
 | Subproject | Teammembers |
 | --- | --- | 
-| SCARA arm | JRikken (Mechatronics) |
-| Vision & Contours | ruudvd & woutkanters (Mechatronics) |
-| System integration | lorenzjanssen (Mechanical) & CVH96 (Automotive) |
+| SCARA arm | [https://github.com/JRikken](JRikken) (Mechatronics) |
+| Vision & Contours | [https://github.com/ruudvd](ruudvd) & [https://github.com/woutkanters](woutkanters) (Mechatronics) |
+| System integration | [https://github.com/lorenzjanssen](lorenzjanssen)lorenzjanssen (Mechanical) & [https://github.com/CVH96](CVH96) (Automotive) |
 
 For more information about the minor Adaptive Robotics: [Minor Adaptive Robotics information](http://minoradaptiverobotics.nl/)
 ## Project context
