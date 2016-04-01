@@ -14,6 +14,6 @@ The process is about making products with composite materials which require a co
 * [ ] A system which is capable to convert an object to a pointcloud and turn this pointcloud into a movement plan for the end effector.
 * [ ] A clear overview of the system and making sure the various components can be adjusted separately and not changing the whole. Also a calculation of the dynamic features of the SCARA arm.
 
-### Optional Project goals:
+   ### Optional Project goals:
 * [ ] Modular effector & control software capable of regulating the pressure delivered by the effector.
 * [ ] Create a safety system which is capable to recognize and detect body parts and adjust the movement of the robot arm.
