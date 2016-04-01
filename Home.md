@@ -7,6 +7,8 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ***
+## Project members
+[Project team](https://github.com/orgs/MinorAR/teams/scara-arm-team)
 
 
 
