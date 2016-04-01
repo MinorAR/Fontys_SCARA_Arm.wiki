@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Welcome to the Fontys SCARA Arm wiki!](#welcome-to-the-fontys-scara-arm-wiki)
+  - [Introduction](#introduction)
+  - [Project information](#project-information)
+  - [Project context](#project-context)
+  - [Project goals:](#project-goals)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 **Contents**
 * [[Home|Home]]
 * [[3D vision sensor selection|3D-vision-sensor-selection]]
