@@ -1,1 +1,1 @@
-Fontys Eindhoven minor Adaptive Robotics
+Fontys Eindhoven minor Adaptive Robotics projects
