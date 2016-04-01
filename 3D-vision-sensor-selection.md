@@ -7,6 +7,8 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+***
+
 # 3D vision sensor selection
 ***
 ## Introduction

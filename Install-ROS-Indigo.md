@@ -7,6 +7,8 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+
+***
 ## Installing ROS
 Start with installing ROS Indigo:
 [install ROS indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
