@@ -3,7 +3,7 @@
 ## Introduction
 This project is a project within the minor Adaptive Robotics for the Fontys university of applied sciences engineering department 
 ## Project information
-The [Project team](https://github.com/orgs/MinorAR/teams/scara-arm-team) consist of three Mechatronics, one Mechanical and one Automotive engineering students
+The [Project team](https://github.com/orgs/MinorAR/teams/scara-arm-team) consist of three Mechatronics, one Mechanical and one Automotive bachelor of engineering third years students
 For more information about the minor Adaptive Robotics: [Minor Adaptive Robotics information](http://minoradaptiverobotics.nl/)
 ## Project context
 The composite automation system project takes place at Fontys Hogescholen Engineering. The purpose of this project is to deliver a working demonstrator that is able to detect a certain object and operate it. A scara robotic arm is given to use for this goal. An extra axis is needed to be able to reach all over the object. To detect the object a vision system will be designed.
