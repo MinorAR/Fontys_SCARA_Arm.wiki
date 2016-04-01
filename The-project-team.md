@@ -1,2 +1,2 @@
 # Project members
-[Project team](@MinorAR/scara-arm-team)
+[Project team](https://github.com/orgs/MinorAR/teams/scara-arm-team)
