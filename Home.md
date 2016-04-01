@@ -8,10 +8,12 @@ For more information about the minor Adaptive Robotics: [Minor Adaptive Robotics
 ## Project context
 The composite automation system project takes place at Fontys Hogescholen Engineering. The purpose of this project is to deliver a working demonstrator that is able to detect a certain object and operate it. A scara robotic arm is given to use for this goal. An extra axis is needed to be able to reach all over the object. To detect the object a vision system will be designed.
 The process is about making products with composite materials which require a complex producing method which costs a lot of time. So the first question was: which part of this process can be automated with the available material the robotics lab? The following parts of process were interesting for this project which are: product polishing, cleaning the surface of the mold, and putting a gel coat.
+
 ## Project goals:
 * [ ] A working SCARA arm which is capable to follow XYZ (+R(z/y/z)) coordinates controlled by ROS
 * [ ] A system which is capable to convert an object to a pointcloud and turn this pointcloud into a movement plan for the end effector.
 * [ ] A clear overview of the system and making sure the various components can be adjusted separately and not changing the whole. Also a calculation of the dynamic features of the SCARA arm.
+
 ### Optional Project goals:
 * [ ] Modular effector & control software capable of regulating the pressure delivered by the effector.
 * [ ] Create a safety system which is capable to recognize and detect body parts and adjust the movement of the robot arm.
