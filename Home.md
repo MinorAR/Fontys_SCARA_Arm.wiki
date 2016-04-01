@@ -10,14 +10,9 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-**Contents**
-* [[Home|Home]]
-* [[3D vision sensor selection|3D-vision-sensor-selection]]
-* [[Install ROS Indigo|install-ros-indigo]]
-
 ***
 
-# Welcome to the Fontys SCARA Arm wiki!
+# Fontys SCARA Arm wiki!
 ***
 ## Introduction
 This project is a project within the minor Adaptive Robotics for the Fontys university of applied sciences engineering department 
