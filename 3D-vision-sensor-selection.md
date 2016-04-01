@@ -13,10 +13,19 @@
 ***
 ## Introduction
 For this project is a 3D vision sensor needed to generate a pointcloud that is needed for following surfaces with the Scara arm. We consider a few sensors which are available from the Fontys Mechatronics lectorate.
-[ROS source](http://rosindustrial.org/news/2016/1/13/3d-camera-survey)
+
+[Source](http://rosindustrial.org/news/2016/1/13/3d-camera-survey)
 ## Comparison
-Sensor | 2 | 3 
---- | --- | ---
-| Test2 | test3
+|Image:|![ASUS® XtionPro™ Live](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/5699636e1c121004ba2524be/1452893039087/?format=100w)|![Microsoft® Kinect™ 2.0](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/56996b391a5203aa7d499cb8/1452895036930/?format=100w)|![Stereolabs® ZED™](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/569d37dd3b0be35eb45deb7d/1453144045683/?format=100w)|
+--- | --- | --- |
 
-
+|Type:| Structured light | Time of flight | Embedded stereo |
+|Depth Range:| 0.8 to 3.5 m | 0.5 to 4.5 m | 1.5 to 20 m |
+|3D Resolution:| 640 x 480 |  512 x 424 | 2208 x 1242 max |
+|RGB Resolution:| 1280 x 1024 |  1920 x 1080 | 2208 x 1242 max |
+|Frame Rate:| 30 | 30 |  15 fps at max res, 120 fps at VGA res. |
+|fps Latency:| ~1.5 frames | 20 ms minimum | 1 frame |
+|FOV:| 58° H, 45° V |  70° H, 60° V | 96° H, 54° V |
+|Physical dims:| ~180x40x25 mm (head) | ~250x70x45 mm (head) | 175x30x33 mm |
+|Interface:| USB 2.0 | USB 3.0 |  USB 3.0 |
+|Notes:| Similar internals to the Xbox Kinect 1.0.| Latency is multiple frames. Active cooling. | Latency not confirmed. |
