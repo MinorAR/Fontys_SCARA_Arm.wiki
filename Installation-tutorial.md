@@ -30,9 +30,3 @@ Clone the github repository:
 Make the Catkin workspace:
 
 `$ catkin_make`
-
-
-
-
-
-## Load model in ROS
