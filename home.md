@@ -4,7 +4,7 @@
 * [[Install ROS Indigo|install-ros-indigo]]
 
 ***
-
+# Fontys SCARA Arm wiki!
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
@@ -17,7 +17,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Fontys SCARA Arm wiki!
 ## Introduction
 This project is a project within the minor Adaptive Robotics for the Fontys university of applied sciences engineering department in Eindhoven (the Netherlands) as part of the Composite Automation System (C.A.S.)
 ## Project information
