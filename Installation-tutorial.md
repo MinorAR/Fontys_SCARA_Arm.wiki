@@ -24,7 +24,7 @@ First source the install file:
 
 `$ source /opt/ros/indigo/setup.bash`
 
-Clone the github repository:
+Clone the github repository (home directory preferred):
 
 `$ git clone https://github.com/MinorAR/Fontys_SCARA_Arm.git`
 
