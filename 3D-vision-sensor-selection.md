@@ -12,15 +12,12 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-***
-# 3D vision sensor selection
-***
-## Introduction
+# Introduction
 For this project is a 3D vision sensor needed to generate a pointcloud that is needed for following surfaces with the Scara arm. We consider a few sensors which are available from the Fontys Mechatronics lectorate.
 
 [Source](http://rosindustrial.org/news/2016/1/13/3d-camera-survey)
-## Comparison 3D sensor
-### Asus XtionPro Live
+# Comparison 3D sensor
+## Asus XtionPro Live
 ![ASUS® XtionPro™ Live](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/5699636e1c121004ba2524be/1452893039087/?format=200w)
 
 | Info | Data |
@@ -36,7 +33,7 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 | Interface: | USB 2.0 |
 | Notes: | Similar internals to the Xbox Kinect 1.0. |
 
-### Microsoft Kinect 2.0
+## Microsoft Kinect 2.0
 ![Microsoft® Kinect™ 2.0](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/56996b391a5203aa7d499cb8/1452895036930/?format=200w)
 
 | Info | Data |
@@ -52,7 +49,7 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 | Interface: | USB 3.0 |
 | Notes: |  Latency with ROS is multiple frames. Active cooling. | 
 
-### Stereolabs ZED
+## Stereolabs ZED
 ![Stereolabs® ZED™](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/569d37dd3b0be35eb45deb7d/1453144045683/?format=200w)
 
 | Info | Data |
@@ -68,7 +65,7 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 | Interface: | USB 3.0 |
 | Notes: | Latency not confirmed. |
 
-### Comparison scoring table
+## Comparison scoring table
 
 | 3D camera | Depth Range | 3D resolution | **Total** |
 | --- | --- | --- | --- | --- |
@@ -77,6 +74,6 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 | Kinect 2 | 4(16) | 3(9) | 25 |
 | ZED stereocamera | 2(8) | 4(12) | 20 |
 
-## 3D sensor placing
+# 3D sensor placing
 
 The sensor can be placed on two different ways, static on a fixed position or on the arm of the robot (moveable position)
