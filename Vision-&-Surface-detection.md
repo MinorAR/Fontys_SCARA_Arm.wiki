@@ -2,14 +2,13 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [3D vision sensor selection](#3d-vision-sensor-selection)
-  - [Introduction](#introduction)
-  - [Comparison 3D sensor](#comparison-3d-sensor)
-    - [Asus XtionPro Live](#asus-xtionpro-live)
-    - [Microsoft Kinect 2.0](#microsoft-kinect-20)
-    - [Stereolabs ZED](#stereolabs-zed)
-    - [Comparison scoring table](#comparison-scoring-table)
-  - [3D sensor placing](#3d-sensor-placing)
+- [Introduction](#introduction)
+- [Comparison 3D sensor](#comparison-3d-sensor)
+  - [Asus XtionPro Live](#asus-xtionpro-live)
+  - [Microsoft Kinect 2.0](#microsoft-kinect-20)
+  - [Stereolabs ZED](#stereolabs-zed)
+  - [Comparison scoring table](#comparison-scoring-table)
+- [3D sensor placing](#3d-sensor-placing)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
