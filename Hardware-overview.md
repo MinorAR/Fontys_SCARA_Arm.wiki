@@ -6,4 +6,6 @@
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/header.png)
 
-# Under construction
+# Dimensions
+
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/scaradimensions.png)
