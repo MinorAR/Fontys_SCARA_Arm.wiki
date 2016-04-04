@@ -3,7 +3,8 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Installing ROS](#installing-ros)
+- [Installing ROS & Git](#installing-ros-&-git)
+- [Installing ROS workspace](#installing-ros-workspace)
 - [Load model in ROS](#load-model-in-ros)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
