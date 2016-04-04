@@ -76,3 +76,7 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 | XtionPro live / Kinect 1 | 3(12) | 3(9) | 21 |
 | Kinect 2 | 4(16) | 3(9) | 25 |
 | ZED stereocamera | 2(8) | 4(12) | 20 |
+
+## 3D sensor placing
+
+The sensor can be places on two different ways, static on a fixed position or on the arm of the robot (moveable position)
