@@ -1,4 +1,4 @@
 #Contents
 * [[Home|home]]
-* [[Vision & surface detection|Vision-&-surface-selection]]
+* [[Vision & surface detection|Vision-&-Surface-detection]]
 * [[Install ROS Indigo|install-ros-indigo]]
