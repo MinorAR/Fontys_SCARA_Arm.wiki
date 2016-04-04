@@ -8,6 +8,7 @@
     - [Asus XtionPro Live](#asus-xtionpro-live)
     - [Microsoft Kinect 2.0](#microsoft-kinect-20)
     - [Stereolabs ZED](#stereolabs-zed)
+    - [Comparison scoring table](#comparison-scoring-table)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
