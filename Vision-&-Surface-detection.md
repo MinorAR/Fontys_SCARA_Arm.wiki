@@ -17,6 +17,10 @@
 For this project is a 3D vision sensor needed to generate a pointcloud that is needed for following surfaces with the Scara arm. We consider a few sensors which are available from the Fontys Mechatronics lectorate.
 
 [Source](http://rosindustrial.org/news/2016/1/13/3d-camera-survey)
+# Flowchart
+
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/flowchart.png)
+
 # Comparison 3D sensor
 ## Asus XtionPro Live
 ![ASUS® XtionPro™ Live](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/5699636e1c121004ba2524be/1452893039087/?format=200w)
