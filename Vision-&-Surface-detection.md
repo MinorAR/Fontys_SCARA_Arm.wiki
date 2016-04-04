@@ -22,6 +22,16 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/flowchartVS.png)
 
 # Comparison 3D sensor
+
+## Comparison scoring table
+
+| 3D camera | Depth Range | 3D resolution | **Total** |
+| --- | --- | --- | --- | --- |
+| **Multiplier:** | 4 | 3 | - |
+| [XtionPro live / Kinect 1](#asus-xtionpro-live) | 3(12) | 3(9) | 21 |
+| [Kinect 2](#microsoft-kinect-20) | 4(16) | 3(9) | 25 |
+| [ZED stereocamera](#stereolabs-zed) | 2(8) | 4(12) | 20 |
+
 ## Asus XtionPro Live
 ![ASUS® XtionPro™ Live](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/5699636e1c121004ba2524be/1452893039087/?format=200w)
 
@@ -69,15 +79,6 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 | Physical dims: | 175x30x33 mm |
 | Interface: | USB 3.0 |
 | Notes: | Latency not confirmed. |
-
-## Comparison scoring table
-
-| 3D camera | Depth Range | 3D resolution | **Total** |
-| --- | --- | --- | --- | --- |
-| **Multiplier:** | 4 | 3 | - |
-| [XtionPro live / Kinect 1](#asus-xtionpro-live) | 3(12) | 3(9) | 21 |
-| [Kinect 2](#microsoft-kinect-20) | 4(16) | 3(9) | 25 |
-| [ZED stereocamera](#stereolabs-zed) | 2(8) | 4(12) | 20 |
 
 # 3D sensor placing
 
