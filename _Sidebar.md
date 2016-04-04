@@ -1,4 +1,4 @@
-#Contents
+#Contents of Wiki
 * [[Home|home]]
 * [[Installation Tutorial|installation-tutorial]]
 * [[Hardware overview|Hardware-overview]]
