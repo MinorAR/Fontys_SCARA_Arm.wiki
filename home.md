@@ -1,7 +1,7 @@
 #Contents
 * [[Home|home]]
-* [[Vision & surface detection|Vision-&-Surface-detection]]
 * [[Install ROS Indigo|install-ros-indigo]]
+* [[Vision & surface detection|Vision-&-Surface-detection]]
 
 ***
 # Fontys SCARA Arm wiki!
