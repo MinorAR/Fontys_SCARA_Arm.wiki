@@ -9,6 +9,7 @@
     - [Microsoft Kinect 2.0](#microsoft-kinect-20)
     - [Stereolabs ZED](#stereolabs-zed)
     - [Comparison scoring table](#comparison-scoring-table)
+  - [3D sensor placing](#3d-sensor-placing)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -76,4 +77,4 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 
 # 3D sensor placing
 
-The sensor can be placed on two different ways, static on a fixed position or on the arm of the robot (moveable position)
+The sensor can be places on two different ways, static on a fixed position or on the arm of the robot (moveable position)
