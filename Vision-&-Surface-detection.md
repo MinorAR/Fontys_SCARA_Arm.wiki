@@ -19,7 +19,7 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 [Source](http://rosindustrial.org/news/2016/1/13/3d-camera-survey)
 # Flowchart
 
-![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/flowchart.png)
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/flowchartVS.png)
 
 # Comparison 3D sensor
 ## Asus XtionPro Live
