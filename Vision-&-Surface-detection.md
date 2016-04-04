@@ -75,9 +75,9 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 | 3D camera | Depth Range | 3D resolution | **Total** |
 | --- | --- | --- | --- | --- |
 | **Multiplier:** | 4 | 3 | - |
-| XtionPro live / Kinect 1 | 3(12) | 3(9) | 21 |
-| Kinect 2 | 4(16) | 3(9) | 25 |
-| ZED stereocamera | 2(8) | 4(12) | 20 |
+| [XtionPro live / Kinect 1](#asus-xtionpro-live) | 3(12) | 3(9) | 21 |
+| [Kinect 2](#microsoft-kinect-20) | 4(16) | 3(9) | 25 |
+| [ZED stereocamera](#stereolabs-zed) | 2(8) | 4(12) | 20 |
 
 # 3D sensor placing
 
