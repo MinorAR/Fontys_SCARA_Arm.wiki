@@ -23,10 +23,6 @@ First source the install file:
 
 `$ source /opt/ros/indigo/setup.bash`
 
-Go to the directory where the workspace must be placed (default is home/):
-
-`$ cd <location for workspace>`
-
 make the catkin_ws directory:
 
 `$ mkdir -p ~/catkin_ws/`
