@@ -79,4 +79,4 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 
 ## 3D sensor placing
 
-The sensor can be places on two different ways, static on a fixed position or on the arm of the robot (moveable position)
+The sensor can be placed on two different ways, static on a fixed position or on the arm of the robot (moveable position)
