@@ -23,14 +23,6 @@ First source the install file:
 
 `$ source /opt/ros/indigo/setup.bash`
 
-make the catkin_ws directory:
-
-`$ mkdir -p ~/catkin_ws/`
-
-Goto the directory that is just created: 
-
-`$ cd ~/catkin_ws/`
-
 Clone the github repository:
 
 `$ git clone https://github.com/MinorAR/Fontys_SCARA_Arm.git`
