@@ -4,7 +4,7 @@
 
 - [3D vision sensor selection](#3d-vision-sensor-selection)
   - [Introduction](#introduction)
-  - [Comparison](#comparison)
+  - [Comparison 3D sensor](#comparison-3d-sensor)
     - [Asus XtionPro Live](#asus-xtionpro-live)
     - [Microsoft Kinect 2.0](#microsoft-kinect-20)
     - [Stereolabs ZED](#stereolabs-zed)
