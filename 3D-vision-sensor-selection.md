@@ -77,4 +77,8 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 
 # 3D sensor placing
 
-The sensor can be places on two different ways, static on a fixed position or on the arm of the robot (moveable position)
+The camera can be mounted on two different positions. One is somewhere on the frame (fixed position) and the other is on the SCARA arm (moveable position). To be able to see the whole object we need to mount the camera onto the SCARA arm. Then we can move the camera around the object and map the all surfaces. As you can see in the picture below, we cant see the whole object if the camera is at a fixed position.
+
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Blindspots_Vision.png)
+
+
