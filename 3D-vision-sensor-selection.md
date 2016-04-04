@@ -67,7 +67,7 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 | Interface: | USB 3.0 |
 | Notes: | Latency not confirmed. |
 
-### Comparison table
+### Comparison scoring table
 
 | 3D camera | Depth Range | 3D resolution | **Total** |
 | --- | --- | --- | --- | --- |
