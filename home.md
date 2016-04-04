@@ -15,7 +15,7 @@
 # Fontys SCARA Arm wiki!
 ***
 ## Introduction
-This project is a project within the minor Adaptive Robotics for the Fontys university of applied sciences engineering department in Eindhoven (the Netherlands)
+This project is a project within the minor Adaptive Robotics for the Fontys university of applied sciences engineering department in Eindhoven (the Netherlands) as part of the Composite Automation System (C.A.S.)
 ## Project information
 The [Project team](https://github.com/orgs/MinorAR/teams/scara-arm-team) consist of one Automotive , one Mechanical and  three Mechatronics students (bachelor of engineering, third years).
 The division of tasks is as follows:
@@ -28,7 +28,7 @@ The division of tasks is as follows:
 
 For more information about the minor Adaptive Robotics: [Minor Adaptive Robotics information](http://minoradaptiverobotics.nl/)
 ## Project context
-The composite automation system project takes place at Fontys Hogescholen Engineering. The purpose of this project is to deliver a working demonstrator that is able to detect a certain object and operate it. A scara robotic arm is given to use for this goal. An extra axis is needed to be able to reach all over the object. To detect the object a vision system will be designed.
+The purpose of this project is to deliver a working demonstrator that is able to detect a certain object and operate it. A scara robotic arm is given to use for this goal. An extra axis is needed to be able to reach all over the object. To detect the object a vision system will be designed.
 The process is about making products with composite materials which require a complex producing method which costs a lot of time. So the first question was: which part of this process can be automated with the available material the robotics lab? The following parts of process were interesting for this project which are: product polishing, cleaning the surface of the mold, and putting a gel coat.
 
 ## Project goals
