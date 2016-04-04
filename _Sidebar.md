@@ -1,4 +1,4 @@
 #Contents
 * [[Home|home]]
-* [[3D vision sensor selection|3D-vision-sensor-selection]]
+* [[Vision & surface detection|Vision-&-surface-selection]]
 * [[Install ROS Indigo|install-ros-indigo]]
