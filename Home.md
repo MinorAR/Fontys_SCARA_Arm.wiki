@@ -1,4 +1,4 @@
-![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/header.png)
+![](https://github.com/MinorAR/img/header.png)
 #Contents of Wiki
 * [[Home|home]]
 * [[Installation Tutorial|installation-tutorial]]
