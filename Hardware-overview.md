@@ -8,11 +8,16 @@
 
 # Description
 
-**_TODO_**
+The SCARA arm is based on 3 parallel revolute joints. 
+With this configuration the SCARA arm has 3 degrees of freedom (x, y, rz). 
+Current applications of SCARA arms involve mainly pick and place applications. 
+This particular SCARA arm is based on 3 dynamixel RX-64 servos, and will be controlled using ROS.
 
 # Pictures
 
-**_TODO_**
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/SCARA_pic_1.png)
+
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/SCARA_pic_2.png)
 
 # Dimensions
 
@@ -20,8 +25,10 @@
 
 # Specifications motors
 
-**_TODO_**
+Type: Dynamixel MX-64
+
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Dynamixel_MX-64-spec.png)
 
 # Additional information 
 
-[Hardware control system](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/Hardware-control-system)
+* [Hardware control system](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/Hardware-control-system)
