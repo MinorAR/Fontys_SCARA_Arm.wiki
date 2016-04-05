@@ -6,6 +6,22 @@
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/header.png)
 
+# Description
+
+**_TODO_**
+
+# Pictures
+
+**_TODO_**
+
 # Dimensions
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/scaradimensions.png)
+
+# Specifications motors
+
+**_TODO_**
+
+# Additional information 
+
+[Hardware control system](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/Hardware-control-system)
