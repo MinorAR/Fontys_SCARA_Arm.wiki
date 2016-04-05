@@ -10,35 +10,29 @@ The implementation of the arm using MoveIt consists of a couple main parts:
 
 To start on the implementation of the arm, first a basic model of the robot is made to perform basic testing. 
 Eventually, this model will be replaced by a more elaborate model containing more visual (and more importantly collision) data. 
-An overview of the interfaces used between MoveIt, the hardware and our clients are given in the next sections. 
+An overview of the interfaces used between MoveIt, the hardware and the arm's clients are given in the next sections. 
 
 # MoveIt overview
 
-The MoveIt package has one central part: the move_group. This piece of software basically ties together a wide variety of software and information. 
+The MoveIt package has one central part: the move_group. This piece of software basically ties together a wide variety of software and information and will generally be the point where we need to connect most of our custom software. 
 An overview of the data going in and coming out of the move_group can be found below. 
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/MoveItComponents.png)
 
 # Hardware interface
 
-**_TODO_**
+## Robot control
+
+The move_group connects to the hardware using a _FollowJointTrajectoryAction_ interface. 
+This is an action server which basically receives information about the desired state (position or effort) of a group of joints. 
+This information then has to be distributed over the individual joints, which each have an individual controller. 
+
+## Robot feedback
+
+The robot has to send back feedback about its current configuration to the move_group for it to be able to now where it is at what time. 
+This is done in two parts: joint states and robot state. Joint state tells something about the individual joints, where robot state tells something
+about the entire robot (tf). 
 
 # Control interface
 
-**_TODO_**
-
-### Kop 3
-
-* Punt 1
-* Punt 2
-* Punt 3
-
-1. num 1
-2. num 2
-3. num 3
-
-**Bold**
-_italic_
-`mono`
-
-[link](http://www.google.nl/)
+Various options can be used, but for this application cartesian path planning looks promising. 
