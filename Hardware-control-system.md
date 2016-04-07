@@ -9,7 +9,7 @@ The implementation of the arm using MoveIt consists of a couple main parts:
 3. The control interface (clients need to connect to the arm to use it)
 
 To start on the implementation of the arm, first a basic model of the robot is made to perform basic testing. 
-Eventually, this model will be replaced by a more elaborate model containing more visual (and more importantly collision) data. 
+Eventually, this model will be replaced by a more elaborate model containing more visual (and more importantly: collision) data. 
 An overview of the interfaces used between MoveIt, the hardware and the arm's clients are given in the next sections. 
 
 # MoveIt overview
@@ -36,3 +36,48 @@ about the entire robot (tf).
 # Control interface
 
 Various options can be used, but for this application cartesian path planning looks promising. 
+
+# Implementation
+For now, two main methods of implementation can be identified: 
+
+1. An implementation based on the dynamixel meta controller
+2. An implementation based on the ROS controllers
+
+## Implementation based on dynamixel meta controller
+
+In this case the dynamixel meta controller is used as the main action server to execute joint trajectory actions coming from the move_group. This means that the following needs to be created by us: 
+
+1. A controller package 'posing' as a dynamixel position controller which controls the linear axis
+2. Translator nodes which translate the joint states from dynamixel_msgs/JointState to control_msgs/JointState
+
+Pro's: 
+
+* Quicker startup time: the dynamixel controllers should work 'out of the box' with MoveIt (that is, if we create the translator nodes for the joint states)
+
+Con's:
+
+* The control system will only work with the dynamixel based SCARA arm, for other motors we probably need to swap the meta controller as well
+
+## Implementation based on ros controllers
+
+In this case we use the joint trajectory action software supplied by the ros_controllers package. We have to set this up in combination with the dynamixel controllers for the dynamixel controlled joints, and with a custom controller for the linear axis. The following has to be created by us: 
+
+1. Translator nodes which translate the joint states from dynamixel_msgs/JointState to control_msgs/JointState
+2. Custom controller for the linear axis (based on standard ROS messages)
+
+Pro's: 
+
+* A more reusable system: main controller is part of ros, when changing to an arm based on other motors we can just swap the joint controllers
+
+Con's: 
+
+* Usage of dynamixel controllers combined with the ros joint trajectory action server is not tested yet
+
+# Current state
+
+At the time of writing a ROS controller based implementation seems most promising. This because: 
+
+* This will result in a more reusable system
+* This will be actively maintained by the ROS comunity
+* We can test the dynamixel controllers combined with the ros trajectory server already in an early stage of development (relatively low risk)
+
