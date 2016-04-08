@@ -38,4 +38,4 @@ Type: Dynamixel MX-64
 
 # Additional information 
 
-* [Hardware control system](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/Hardware-control-system)
+* [[Hardware control system|Hardware-control-system-documentation]]
