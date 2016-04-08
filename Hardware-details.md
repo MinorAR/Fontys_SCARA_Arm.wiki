@@ -38,4 +38,4 @@ Type: Dynamixel MX-64
 
 # Additional information 
 
-* [[Hardware control system|Hardware-control-system-documentation]]
+* [[Hardware control system documentation|Hardware-control-system-documentation]]
