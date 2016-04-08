@@ -73,6 +73,40 @@ Con's:
 
 * Usage of dynamixel controllers combined with the ros joint trajectory action server is not tested yet
 
+# Basic overview of data flow
+
+**_TODO_**
+See which node sends individual information & which nodes sends information about a group of joints...
+Example: dynamixel_msgs/JointState is for single joint, while sensor_msgs/JointState contains an array for all joints...
+
+Starting from the move_group: 
+
+* The joint_trajectory_controller (ros_controllers) is called using a FollowJointTrajectory action. This node breaks down movement data for a group of joints, planned by the move_group, and distributes it to the joint controllers
+* The joint controllers (for example joint_position_controller (dynamixel_controllers)) are called using a topic (/joint_name/command, type: std_msgs/Float64) which in its turn control the hardware. Usually these controllers also publish the joint's state over a topic (in the case of dynamixel motors: /joint_name/state, type: dynamixel_msgs/JointState, the move_group expects type sensor_msgs/JointState)
+* The joint states are directly fetched by the move_group
+* The joint states are also fetched by the robot_state_publiser which turns the joint states into data for the tf tree. (robot_state_publiser also expects sensor_msgs/JointState)
+
+# Breakdown of work
+
+Desired end result of the control system will be a system that can perform the following tasks: 
+
+* Purely simulate the system's operation
+* Merge simulation with real vision data (to do soft testing of new products)
+* Physical control of the hardware
+
+Work on the control system can be divided in a number of subtasks:
+
+* To control the hardware (first priority)
+..* Create a proper URDF model containing all relevant physical data of the system
+..* Set up MoveIt
+..* Set up motor controllers
+..* Set up joint state publishers (in the case of the dynamixels this requires some sort of translation node)
+..* Set up a robot state publisher
+* To do simulation
+..* Connect the existing hardware control system to Gazebo
+* To do merged simulation
+..* Connect the vision sensor's input to Gazebo
+
 # Current state
 
 At the time of writing a ROS controller based implementation seems most promising. This because: 

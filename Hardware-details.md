@@ -36,6 +36,21 @@ Type: Dynamixel MX-64
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Dynamixel_MX-64-spec.png)
 
+# Breakdown of work
+
+The mechanical work to be done to make the existing SCARA arm suited for the desired application can be broken down into some subtasks: 
+
+* Design a linear axis to allow for motion in the z axis (preferably based on existing components)
+* Design an extension to the arm to allow for motion around the y axis (preferably based on the same type of motors already used)
+* Design a frame to mount the system and the objects that needs processing
+* Design a mount for the vision sensor
+
+Besides the mechanical work some electrical work needs to be done as well (since it is not much and closely related to the mechanical work it is listed here)
+
+* Refurbish the existing arm (some connections are broken)
+* Design a cable guide for the linear motion
+* Design a simple connection system (for example: 1 USB cable & 1 mains connection) to the entire setup
+
 # Additional information 
 
 * [[Hardware control system documentation|Hardware-control-system-documentation]]
