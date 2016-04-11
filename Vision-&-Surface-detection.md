@@ -39,7 +39,7 @@ From the [Scan n plan](http://rosindustrial.org/scan-n-plan/) website there are 
 
 | [Sensor layer](#sensor-layer) | [Pointcloud layer](#pointcloud-layer) | [Slicer](#slicer) | [Pathplanner](#pathplanner) |[Hardware layer](#hardware-layer) |
 | --- | --- | --- | --- | --- |
-| Kinect 1 | ROS pcl cpp programm | ROS cpp programm | ROS cpp programm | SCARA moveit |
+| Kinect 1 | ROS pcl cpp program | ROS cpp program | ROS cpp program | SCARA moveit |
 | Asus Xtion | 
 | ZED stereocamera | 
 
