@@ -47,9 +47,15 @@ The software will be written in a cpp programm and makes use of the [Pointcloud 
 
 ## Slicer
 
+On the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#how-b%C3%A9zier-works) github is good example of the princeple we want to use in this project.
+
 ## Pathplanner
 
+Also on the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#4-mesh-normals) github is a nice example to find for the point for a pointplanner.
+
 ## Hardware layer
+
+For controlling the hardware, the data is send to Moveit package of the scara hardware
 
 # Comparison 3D sensor
 
