@@ -6,7 +6,7 @@ The implementation of the arm using MoveIt consists of a couple main parts:
 
 1. The robot model (the MoveIt package relies on an URDF model of the robot to do its calculations)
 2. The hardware interface (the MoveIt package needs to connect to the arm to control it, but also the current state of the arm needs to be send back to the MoveIt package)
-3. The control interface (clients need to connect to the arm to use it)
+3. The control interface (clients need to connect to MoveIt to use it)
 
 To start on the implementation of the arm, first a basic model of the robot is made to perform basic testing. 
 Eventually, this model will be replaced by a more elaborate model containing more visual (and more importantly: collision) data. 
@@ -19,31 +19,37 @@ An overview of the data going in and coming out of the move_group can be found b
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/MoveItComponents.png)
 
+# Control interface
+
+Various options can be used to connect clients to the move_group, but for this application cartesian path planning looks promising. 
+
 # Hardware interface
+
+Looking at the interface with the hardware it is important to note that there are two distinctly different parts we need to take care of: 
+
+1. Receiving information about the robot
+2. Controlling the robot
+
+More information about these tasks is given below. 
+
+## Robot feedback
+
+The robot has to send back feedback about its current configuration to the move_group for it to be able to now where it is at what time. This is done in two parts: joint states and robot state. Joint state tells something about the individual joints, where robot state tells something about the entire robot (tf). 
 
 ## Robot control
 
 The move_group connects to the hardware using a _FollowJointTrajectoryAction_ interface. 
-This is an action server which basically receives information about the desired state (position or effort) of a group of joints. 
-This information then has to be distributed over the individual joints, which each have an individual controller. 
+This interface is supplied by an action server which basically receives information about the desired state (position or effort) of a group of joints. 
+This information then has to be distributed over the individual joints, which each have an individual controller.
+There are a couple of ways to connect hardware to MoveIt using this interface, the following are interesting for our application: 
 
-## Robot feedback
+1. Create a complete custom solution
+2. Use the _dynamixel_meta_controller_ package 
+3. Use the _ros_control_ package
 
-The robot has to send back feedback about its current configuration to the move_group for it to be able to now where it is at what time. 
-This is done in two parts: joint states and robot state. Joint state tells something about the individual joints, where robot state tells something
-about the entire robot (tf). 
+For now, point of focus will be option two and three, because it will give the possibility to reuse existing ROS packages, and will therefore save us valueable time. These two options will be discussed in detail below. 
 
-# Control interface
-
-Various options can be used, but for this application cartesian path planning looks promising. 
-
-# Implementation
-For now, two main methods of implementation can be identified: 
-
-1. An implementation based on the dynamixel meta controller
-2. An implementation based on the ROS controllers
-
-## Implementation based on dynamixel meta controller
+### Implementation based on the _dynamixel_meta_controller_ package
 
 In this case the dynamixel meta controller is used as the main action server to execute joint trajectory actions coming from the move_group. This means that the following needs to be created by us: 
 
@@ -58,33 +64,19 @@ Con's:
 
 * The control system will only work with the dynamixel based SCARA arm, for other motors we probably need to swap the meta controller as well
 
-## Implementation based on ros controllers
+### Implementation based on _ros_control_
 
-In this case we use the joint trajectory action software supplied by the ros_controllers package. We have to set this up in combination with the dynamixel controllers for the dynamixel controlled joints, and with a custom controller for the linear axis. The following has to be created by us: 
-
-1. Translator nodes which translate the joint states from dynamixel_msgs/JointState to control_msgs/JointState
-2. Custom controller for the linear axis (based on standard ROS messages)
+In this case we use the joint trajectory action software supplied by the ros_controllers package. We have to set this up in combination with the dynamixel controllers for the dynamixel controlled joints, and with a custom controller for the linear axis. The idea behind the _ros_control_ package is that standardized packages are supplied to control (for example) positions. These standardized controllers are connected to the actual hardware using an hardware abstraction layer. 
 
 Pro's: 
 
-* A more reusable system: main controller is part of ros, when changing to an arm based on other motors we can just swap the joint controllers
+* Connection to the hardware is based on an hardware abstraction layer which makes the control code more reusable
+* A similar setup (using dynamixel motors) is build by TU Darmstadt [see here](https://github.com/tu-darmstadt-ros-pkg/hector_small_arm_common) so ros_control is proven to work with dynamixel motors
+* A plugin is available to connect the control software to gazebo
 
 Con's: 
 
-* Usage of dynamixel controllers combined with the ros joint trajectory action server is not tested yet
-
-# Basic overview of data flow
-
-**_TODO_**
-See which node sends individual information & which nodes sends information about a group of joints...
-Example: dynamixel_msgs/JointState is for single joint, while sensor_msgs/JointState contains an array for all joints...
-
-Starting from the move_group: 
-
-* The joint_trajectory_controller (ros_controllers) is called using a FollowJointTrajectory action. This node breaks down movement data for a group of joints, planned by the move_group, and distributes it to the joint controllers
-* The joint controllers (for example joint_position_controller (dynamixel_controllers)) are called using a topic (/joint_name/command, type: std_msgs/Float64) which in its turn control the hardware. Usually these controllers also publish the joint's state over a topic (in the case of dynamixel motors: /joint_name/state, type: dynamixel_msgs/JointState, the move_group expects type sensor_msgs/JointState)
-* The joint states are directly fetched by the move_group
-* The joint states are also fetched by the robot_state_publiser which turns the joint states into data for the tf tree. (robot_state_publiser also expects sensor_msgs/JointState)
+* An additional layer is inserted between the dynamixel motors and move_group, so the system will be a bit more complex 
 
 # Breakdown of work
 
@@ -100,7 +92,7 @@ Work on the control system can be divided in a number of subtasks:
 ..* Create a proper URDF model containing all relevant physical data of the system
 ..* Set up MoveIt
 ..* Set up motor controllers
-..* Set up joint state publishers (in the case of the dynamixels this requires some sort of translation node)
+..* Set up joint state publishers
 ..* Set up a robot state publisher
 * To do simulation
 ..* Connect the existing hardware control system to Gazebo
@@ -113,5 +105,5 @@ At the time of writing a ROS controller based implementation seems most promisin
 
 * This will result in a more reusable system
 * This will be actively maintained by the ROS comunity
-* We can test the dynamixel controllers combined with the ros trajectory server already in an early stage of development (relatively low risk)
-
+* Standard plugins are available to connect to Gazebo
+* The concept (ros_control & dynamixel motors) has already been proven to work by other projects 
