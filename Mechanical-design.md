@@ -12,8 +12,3 @@ If an extra z axis is added to the base of the arm in the form of a linear guid,
 ### extra axis in the form of joints with an arm
 An other idea was to add multiple axis by adding joints with arms.
 
-## hardware abstraction
-
-<kumt wel?
-
-## sdf
