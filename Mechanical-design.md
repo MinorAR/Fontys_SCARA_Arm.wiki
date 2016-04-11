@@ -7,6 +7,7 @@ In this chapter you will find information about the mechanical design of the sca
 If an extra z axis is added on the end of the arm in the form of a linear guide we reduce the amount of costs and total weight of the system, but we add a lot of moment of inertia. This means that the arm has to move a lot slower to accomplish the same precision.
 
 **pros and cons**
+
 | pro | con |
 | --- | --- |
 | sdf | sdf |
