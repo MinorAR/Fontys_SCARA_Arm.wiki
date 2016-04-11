@@ -1,9 +1,15 @@
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/header.png)
+
 #Contents of Wiki
 * [[Home|home]]
 * [[Installation Tutorial|installation-tutorial]]
 * [[SCARA arm hardware|SCARA-arm-hardware]]
+* [[Mechanical design]]
+* [[Hardware details]]
+* [[Hardware control system design]]
+* [[Hardware control system documentation]]
 * [[Vision & surface detection|Vision-&-Surface-detection]]
+* [[System integration]]
 
 ***
 # Fontys SCARA Arm wiki!
