@@ -49,7 +49,7 @@ For the modularity of the system there is a seperate sensor layer so the that a 
 
 ## Pointcloud layer
 
-The software will be written in a cpp programm and makes use of the [Pointcloud library](http://docs.pointclouds.org/1.0.1/index.html)
+The software will be written in a cpp programm and uses the [Pointcloud library](http://docs.pointclouds.org/1.0.1/index.html)
 
 ![](http://www.pointclouds.org/assets/images/contents/logos/pointcloudlibrary_logo.png)
 
