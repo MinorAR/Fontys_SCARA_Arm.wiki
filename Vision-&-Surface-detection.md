@@ -29,11 +29,27 @@ From the [Scan n plan](http://rosindustrial.org/scan-n-plan/) website there are 
 
 # Hardware abstraction model
 
-| Sensor Layer | Pointcloud layer | Slicer | Pathplanner | Hardware layer |
+| Sensor layer | Pointcloud layer | Slicer | Pathplanner | Hardware layer |
 | --- | --- | --- | --- | --- |
 | Kinect 1 | ROS pcl cpp programm | ROS cpp programm | ROS cpp programm | SCARA moveit |
 | Asus Xtion | 
 | ZED stereocamera | 
+
+## Sensor layer
+
+For the modularity of the system there is a seperate sensor layer so the that a sensor can be replaced.
+
+## Pointcloud layer
+
+The software will be written in a cpp programm and makes use of the [Pointcloud library](http://docs.pointclouds.org/1.0.1/index.html)
+
+![](http://www.pointclouds.org/assets/images/contents/logos/pointcloudlibrary_logo.png)
+
+## Slicer
+
+## Pathplanner
+
+## Hardware layer
 
 # Comparison 3D sensor
 
