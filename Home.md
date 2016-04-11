@@ -8,7 +8,7 @@
 ***
 # Fontys SCARA Arm wiki!
 
-![](http://opteq.nl/images/Myarm1%20(Mobile).jpg)
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/raw/master/img/SCARA_pic_2.png)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
