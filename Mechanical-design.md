@@ -1,5 +1,5 @@
 # Mechanical design
-In this chapter you will find information about the mechanical design of the scara arm.Click <a href="https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/Hardware-details">here</a> to find out more about the scara arm.
+In this chapter you will find information about the mechanical design of the scara arm. Click <a href="https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/Hardware-details">here</a> to find out more about the scara arm.
 
 ## Different constructions
 
