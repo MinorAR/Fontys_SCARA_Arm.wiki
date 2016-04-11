@@ -89,15 +89,15 @@ Desired end result of the control system will be a system that can perform the f
 Work on the control system can be divided in a number of subtasks:
 
 * To control the hardware (first priority)
-..* Create a proper URDF model containing all relevant physical data of the system
-..* Set up MoveIt
-..* Set up motor controllers
-..* Set up joint state publishers
-..* Set up a robot state publisher
+  * Create a proper URDF model containing all relevant physical data of the system
+  * Set up MoveIt
+  * Set up motor controllers
+  * Set up joint state publishers
+  * Set up a robot state publisher
 * To do simulation
-..* Connect the existing hardware control system to Gazebo
+  * Connect the existing hardware control system to Gazebo
 * To do merged simulation
-..* Connect the vision sensor's input to Gazebo
+  * Connect the vision sensor's input to Gazebo
 
 # Current state
 
