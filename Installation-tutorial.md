@@ -20,10 +20,6 @@ install git:
 `$ sudo apt-get install git`
 
 ## Installing ROS workspace
-First source the install file:
-
-`$ source /opt/ros/indigo/setup.bash`
-
 Clone the github repository (home directory preferred):
 
 `$ git clone https://github.com/MinorAR/Fontys_SCARA_Arm.git`
@@ -31,3 +27,7 @@ Clone the github repository (home directory preferred):
 Make the Catkin workspace:
 
 `$ catkin_make`
+
+First source the install file:
+
+`$ source /opt/ros/indigo/setup.bash`
