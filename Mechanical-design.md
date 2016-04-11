@@ -10,7 +10,8 @@ When we add the extra z axis on the end of the arm in the form of a linear guide
 When we add the extra z axis to the base of the arm in the form of a linear guid, we need to use a much larger linear guide to make sure it can lift the whole scara arm.
 
 ## hardware abstraction
-
+|sdf|sdf|SDF|
+|sdf|sdf|sdf|
 
 
 ## sdf
