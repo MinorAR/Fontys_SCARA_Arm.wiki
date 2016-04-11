@@ -4,7 +4,11 @@ In this chapter you will find information about the mechanical design of the sca
 
 ## Different constructions
 
-< verschillende manieren voor het toevoegen van de extra as >
+### Extra axis on the end of the arm
+
+When we add the extra z axis on the end of the arm in the form of a linear guide we reduce the amount of costs and total weight of the system, but we add a lot of inertia. 
+
+### Extra axis on the base
 
 ## hardware abstraction
 
