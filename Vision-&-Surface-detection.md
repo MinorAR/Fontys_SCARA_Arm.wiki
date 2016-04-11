@@ -16,7 +16,6 @@
 # Introduction
 For this project is a 3D vision sensor needed to generate a pointcloud that is needed for following surfaces with the Scara arm. We consider a few sensors which are available from the Fontys Mechatronics lectorate.
 
-[Source](http://rosindustrial.org/news/2016/1/13/3d-camera-survey)
 # Global flowchart
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/flowchartVS.png)
@@ -37,6 +36,8 @@ From the [Scan n plan](http://rosindustrial.org/scan-n-plan/) website there are 
 | ZED stereocamera | 
 
 # Comparison 3D sensor
+
+[Source](http://rosindustrial.org/news/2016/1/13/3d-camera-survey)
 
 ## Comparison scoring table
 Under Construction
