@@ -4,11 +4,19 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Introduction](#introduction)
+- [Global flowchart](#global-flowchart)
+- [Vision & surface detection software design](#vision-&-surface-detection-software-design)
+- [Hardware abstraction model](#hardware-abstraction-model)
+  - [Sensor layer](#sensor-layer)
+  - [Pointcloud layer](#pointcloud-layer)
+  - [Slicer](#slicer)
+  - [Pathplanner](#pathplanner)
+  - [Hardware layer](#hardware-layer)
 - [Comparison 3D sensor](#comparison-3d-sensor)
+  - [Comparison scoring table](#comparison-scoring-table)
   - [Asus XtionPro Live](#asus-xtionpro-live)
   - [Microsoft Kinect 2.0](#microsoft-kinect-20)
   - [Stereolabs ZED](#stereolabs-zed)
-  - [Comparison scoring table](#comparison-scoring-table)
 - [3D sensor placing](#3d-sensor-placing)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
