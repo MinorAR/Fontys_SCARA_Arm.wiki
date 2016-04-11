@@ -27,7 +27,7 @@ From the [Scan n plan](http://rosindustrial.org/scan-n-plan/) website there are 
 ![](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/55b3d1cfe4b07dd5b896ad78/1437848023721/?format=750w)
 ![](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/55b3d1f5e4b0edbb36a4ac7c/1437848066183/?format=750w)
 
-**Hardware abstraction model**
+# Hardware abstraction model
 
 | Sensor Layer | Pointcloud layer | Slicer | Pathplanner | Hardware layer |
 | --- | --- | --- | --- | --- |
