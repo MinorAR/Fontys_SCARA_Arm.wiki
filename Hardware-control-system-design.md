@@ -47,7 +47,7 @@ There are a couple of ways to connect hardware to MoveIt using this interface, t
 2. Use the _dynamixel_meta_controller_ package 
 3. Use the _ros_control_ package
 
-For now, point of focus will be option two and three, because it will give the possibility to reuse existing ROS packages, and will therefore save us valueable time. These two options will be discussed in detail below. 
+For now, point of focus will be option two and three, because it will give the possibility to reuse existing ROS packages, and will therefore save us valuable time. These two options will be discussed in detail below. 
 
 ### Implementation based on the _dynamixel_meta_controller_ package
 
@@ -58,7 +58,7 @@ In this case the dynamixel meta controller is used as the main action server to 
 
 Pro's: 
 
-* Quicker startup time: the dynamixel controllers should work 'out of the box' with MoveIt (that is, if we create the translator nodes for the joint states)
+* Quicker start up time: the dynamixel controllers should work 'out of the box' with MoveIt (that is, if we create the translator nodes for the joint states)
 
 Con's:
 
@@ -66,12 +66,12 @@ Con's:
 
 ### Implementation based on _ros_control_
 
-In this case we use the joint trajectory action software supplied by the ros_controllers package. We have to set this up in combination with the dynamixel controllers for the dynamixel controlled joints, and with a custom controller for the linear axis. The idea behind the _ros_control_ package is that standardized packages are supplied to control (for example) positions. These standardized controllers are connected to the actual hardware using an hardware abstraction layer. 
+In this case we use the joint trajectory action software supplied by the ros_controllers package. We have to set this up in combination with the dynamixel controllers for the dynamixel controlled joints, and with a custom controller for the linear axis. The idea behind the _ros_control_ package is that standardized packages are supplied to control (for example) positions. These standardized controllers are connected to the actual hardware using a hardware abstraction layer. 
 
 Pro's: 
 
 * Connection to the hardware is based on an hardware abstraction layer which makes the control code more reusable
-* A similar setup (using dynamixel motors) is build by TU Darmstadt: [see here](https://github.com/tu-darmstadt-ros-pkg/hector_small_arm_common), so ros_control is proven to work with dynamixel motors
+* A similar setup (using dynamixel motors) is built by TU Darmstadt: [see here](https://github.com/tu-darmstadt-ros-pkg/hector_small_arm_common), so ros_control is proven to work with dynamixel motors
 * A plugin is available to connect the control software to gazebo
 
 Con's: 
@@ -104,6 +104,6 @@ Work on the control system can be divided in a number of subtasks:
 At the time of writing a ROS controller based implementation seems most promising. This because: 
 
 * This will result in a more reusable system
-* This will be actively maintained by the ROS comunity
+* This will be actively maintained by the ROS community
 * Standard plugins are available to connect to Gazebo
 * The concept (ros_control & dynamixel motors) has already been proven to work by other projects 
