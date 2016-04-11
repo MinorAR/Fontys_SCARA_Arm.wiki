@@ -58,7 +58,7 @@ The software will be written in a cpp programm and uses the [Pointcloud library]
 On the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#how-b%C3%A9zier-works) github is good example of the principle we want to use in this project.
 
 ![](https://github.com/ros-industrial-consortium/bezier/blob/indigo-devel/bezier_library/doc/mesh_slicing.png)
-[source](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#how-b%C3%A9zier-works)
+[source](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#3-number-of-slices)
 ## Pathplanner
 
 Also on the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#4-mesh-normals) github is a nice example to find for the point for a pointplanner.
