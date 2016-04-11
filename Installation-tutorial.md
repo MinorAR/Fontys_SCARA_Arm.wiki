@@ -28,6 +28,6 @@ Make the Catkin workspace:
 
 `$ catkin_make`
 
-First source the install file:
+Source the install file:
 
 `$ source /opt/ros/indigo/setup.bash`
