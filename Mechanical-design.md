@@ -8,6 +8,7 @@ If an extra z axis is added on the end of the arm in the form of a linear guide 
 
 **pros and cons**
 | **pro** | **con** |
+| --- | --- |
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/situatie1.png)
 
