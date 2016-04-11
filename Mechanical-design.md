@@ -17,11 +17,25 @@ If an extra z axis is added on the end of the arm in the form of a linear guide 
 
 ### Extra axis on the base
 If an extra z axis is added to the base of the arm in the form of a linear guid, we need to use a much larger linear guide to make sure it can lift the whole scara arm. This makes the movement of the arm more precise and faster in comparison to the option above. The costs and total weight of the system will be more.
+
+**pros and cons**
+
+| pro | con |
+| --- | --- |
+| sdf | sdf |
+
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/situatie2.png)
 
 
 ### extra axis in the form of joints with an arm
 An other idea was to add multiple axis by adding joints with arms.
+
+**pros and cons**
+
+| pro | con |
+| --- | --- |
+| sdf | sdf |
+
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/situatie3.png)
 
 
