@@ -27,9 +27,14 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## Introduction
+# Introduction
 This project is a project within the minor Adaptive Robotics for the Fontys university of applied sciences engineering department in Eindhoven (the Netherlands) as part of the Composite Automation System (C.A.S.)
-## Project information
+
+# Global flowchart
+
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/flowchartVS.png)
+
+# Project information
 The [Project team](https://github.com/orgs/MinorAR/teams/scara-arm-team) consist of one Automotive , one Mechanical and  three Mechatronics students (bachelor of engineering, third years).
 The division of tasks is as follows:
 
@@ -45,11 +50,11 @@ The process is about making products with composite materials which require a co
 The purpose of this project is to deliver a working demonstrator that is able to detect a certain object and follow the surfaces. A scara robotic arm is given to use for this goal. An extra axis is needed to be able to reach all over the object. To detect the object a vision system will be designed.
 
 
-## Project goals
+# Project goals
 * [ ] A working SCARA arm which is capable to follow XYZ (+R(z/y/z)) coordinates controlled by ROS
 * [ ] A system which is capable to convert an object to a pointcloud and turn this pointcloud into a movement plan for the end effector.
 * [ ] A clear overview of the system and making sure the various components can be adjusted separately and not changing the whole. Also a calculation of the dynamic features of the SCARA arm.
 
-   ### Optional Project goals:
+   ## Optional Project goals:
 * [ ] Modular effector & control software capable of regulating the pressure delivered by the effector.
 * [ ] Create a safety system which is capable to recognize and detect body parts and adjust the movement of the robot arm.
