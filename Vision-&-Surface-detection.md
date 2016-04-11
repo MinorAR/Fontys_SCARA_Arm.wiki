@@ -37,7 +37,7 @@ From the [Scan n plan](http://rosindustrial.org/scan-n-plan/) website there are 
 
 # Hardware abstraction model
 
-| Sensor layer | Pointcloud layer | Slicer | Pathplanner | Hardware layer |
+| [[Sensor layer]] | [[Pointcloud layer]] | [[Slicer]] | [[Pathplanner]] | [[Hardware layer]] |
 | --- | --- | --- | --- | --- |
 | Kinect 1 | ROS pcl cpp programm | ROS cpp programm | ROS cpp programm | SCARA moveit |
 | Asus Xtion | 
