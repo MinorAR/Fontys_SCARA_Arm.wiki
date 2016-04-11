@@ -23,16 +23,16 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 
 # Vision & surface detection software design
 
-For the software in ROS are several projects found which have a overlap with this project such as [Scan n plan](http://rosindustrial.org/scan-n-plan/) and [Bezier](https://github.com/ros-industrial-consortium/bezier)
+For the software in ROS are several projects found which have a overlap with this project such as [Scan n plan](http://rosindustrial.org/scan-n-plan/) and [Bezier](https://github.com/ros-industrial-consortium/bezier).
 From the [Scan n plan](http://rosindustrial.org/scan-n-plan/) website there are a few images which is also applicable for this adaptive robotics project:
 ![](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/55b3d1cfe4b07dd5b896ad78/1437848023721/?format=750w)
 ![](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/55b3d1f5e4b0edbb36a4ac7c/1437848066183/?format=750w)
 
 **Hardware abstraction model**
 
-| Sensor Layer | Pointcloud layer | Slicer | Hardware layer |
+| Sensor Layer | Pointcloud layer | Slicer | Pathplanner | Hardware layer |
 | --- | --- | --- | --- |
-| Kinect 1 | ROS pcl cpp programm | ROS cpp programm | SCARA moveit |
+| Kinect 1 | ROS pcl cpp programm | ROS cpp programm | ROS cpp programm | SCARA moveit |
 | Asus Xtion | - | - | - |
 | ZED stereocamera | - | - | - |
 
