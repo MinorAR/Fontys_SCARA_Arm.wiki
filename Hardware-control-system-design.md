@@ -71,7 +71,7 @@ In this case we use the joint trajectory action software supplied by the ros_con
 Pro's: 
 
 * Connection to the hardware is based on an hardware abstraction layer which makes the control code more reusable
-* A similar setup (using dynamixel motors) is build by TU Darmstadt [see here](https://github.com/tu-darmstadt-ros-pkg/hector_small_arm_common) so ros_control is proven to work with dynamixel motors
+* A similar setup (using dynamixel motors) is build by TU Darmstadt: [see here](https://github.com/tu-darmstadt-ros-pkg/hector_small_arm_common), so ros_control is proven to work with dynamixel motors
 * A plugin is available to connect the control software to gazebo
 
 Con's: 
