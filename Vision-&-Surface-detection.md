@@ -24,10 +24,6 @@
 # Introduction
 For this project is a 3D vision sensor needed to generate a pointcloud that is needed for following surfaces with the Scara arm. We consider a few sensors which are available from the Fontys Mechatronics lectorate.
 
-# Global flowchart
-
-![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/flowchartVS.png)
-
 # Vision & surface detection software design
 
 For the software in ROS are several projects found which have a overlap with this project such as [Scan n plan](http://rosindustrial.org/scan-n-plan/) and [Bezier](https://github.com/ros-industrial-consortium/bezier).
