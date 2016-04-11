@@ -24,6 +24,7 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 # Comparison 3D sensor
 
 ## Comparison scoring table
+Under Construction
 
 | 3D camera | Depth Range | 3D resolution | **Total** |
 | --- | --- | --- | --- | --- |
