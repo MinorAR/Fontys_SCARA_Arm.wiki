@@ -90,9 +90,10 @@ The camera can be mounted on two different positions. One is somewhere on the fr
 # Vision software design
 
 **Hardware abstraction model**
-| Sensor Layer | 
-| Kinect 1 |
-| Asus Xtion |
-| ZED stereocamera |
+| Sensor Layer | Pointcloud layer | 
+| --- | --- | 
+| Kinect 1 | ROS |
+| Asus Xtion | - |
+| ZED stereocamera | - |
 
 
