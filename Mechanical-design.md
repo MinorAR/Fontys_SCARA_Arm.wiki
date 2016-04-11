@@ -1,5 +1,5 @@
 # Mechanical design
-In this chapter you will find information about the mechanical design of the scara arm.
+In this chapter you will find information about the mechanical design of the scara arm.Click<a href="http://www.w3schools.com/html/">here</a> to find out more about the scara arm.
 
 ## Different constructions
 
