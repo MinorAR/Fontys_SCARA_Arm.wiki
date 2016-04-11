@@ -91,10 +91,10 @@ The camera can be mounted on two different positions. One is somewhere on the fr
 
 **Hardware abstraction model**
 
-| Sensor Layer | Pointcloud layer | 
-| --- | --- | 
-| Kinect 1 | ROS |
-| Asus Xtion | - |
-| ZED stereocamera | - |
+| Sensor Layer | Pointcloud layer | Hardware layer |
+| --- | --- | --- |
+| Kinect 1 | ROS | SCARA moveit |
+| Asus Xtion | - | - |
+| ZED stereocamera | - | - |
 
 
