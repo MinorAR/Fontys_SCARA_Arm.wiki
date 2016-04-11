@@ -121,7 +121,7 @@ The camera can be mounted on two different positions. One is somewhere on the fr
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Blindspots_Vision.png)
 
 ### position of the vision sensor 
-<moet nog ekkes worde uitgezocht>
+asdf
 
 
 
