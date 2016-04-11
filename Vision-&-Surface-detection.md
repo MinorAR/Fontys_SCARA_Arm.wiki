@@ -64,7 +64,7 @@ On the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-
 Also on the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#4-mesh-normals) github is a nice example to find for the point for a pointplanner.
 
 ![](https://github.com/ros-industrial-consortium/bezier/blob/indigo-devel/bezier_library/doc/mesh_normals.jpg)
-[source](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#3-number-of-slices)
+[source](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#4-mesh-normals)
 ## Hardware layer
 
 For controlling the hardware, the data is send to Moveit package of the scara hardware
