@@ -2,6 +2,10 @@
 * [[Home|home]]
 * [[Installation Tutorial|installation-tutorial]]
 * [[SCARA arm hardware|SCARA-arm-hardware]]
-* [[Vision & surface detection|Vision-&-Surface-detection]]
-* [[system-integration]]
 * [[Mechanical design]]
+* [[Hardware details]]
+* [[Hardware control system design]]
+* [[Hardware control system documentation]]
+* [[Vision & surface detection|Vision-&-Surface-detection]]
+* [[System integration]]
+
