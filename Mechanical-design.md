@@ -1,5 +1,5 @@
 # Mechanical design
-In this chapter you will find information about the mechanical design of the C.A.S project. Click <a href="https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/Hardware-details">here</a> to find out more about the scara arm. To 
+In this chapter you will find information about the mechanical design of the C.A.S project. Click <a href="https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/Hardware-details">here</a> to find out more about the scara arm.  
 
 ## Different constructions
 
@@ -45,6 +45,14 @@ An other idea was to add multiple axis by adding joints with arms. This gives th
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/situatie3.png)
 
 ## Concept selection
-After some discussion the second option was chosen for our project. This is the option with the extra z axis at the base of the scara arm. We think that this option suits our needs the best. We think we can move around more easily with less moment of inertia. This way we can move faster and more accurate. The extra axis that option three provides is not a requirement for this project.
+
+### the choice
+After some discussion the second option was chosen for our project. This is the option with the extra z axis at the base of the scara arm. We think that this option suits our needs the best. We think we can move around more easily with less moment of inertia. This way we can move faster and more accurate. The extra axis that option three provides is not a requirement for this project. 
+
+### The object
+With this choice we needed to place our object against the wall. This way the system can touch the whole surface fitted within the specified range.
+
+
+
 
 
