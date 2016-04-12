@@ -47,7 +47,7 @@ An other idea was to add multiple axis by adding joints with arms. This gives th
 ## Concept selection
 
 ### the choice
-After some discussion the second option was chosen for our project. This is the option with the extra z axis at the base of the scara arm. We think that this option suits our needs the best. We think we can move around more easily with less moment of inertia. This way we can move faster and more accurate. The extra axis that option three provides is not a requirement for this project. 
+After some discussion the second option was chosen for our project. This is the option with the extra z axis at the base of the scara arm. We think that this option suits our needs the best. We think we can move around more easily with less moment of inertia. This way we can move faster and more accurate. The extra axis that option three provides is not a requirement for this project. The fact that option one can only press on the surface in one direction is not enough.
 
 ### The object
 With this choice we needed to place our object against the wall. This way the system can touch the whole surface fitted within the specified range.
