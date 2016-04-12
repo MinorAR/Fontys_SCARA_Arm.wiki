@@ -11,8 +11,8 @@ If an extra z axis is added on the end of the arm in the form of a linear guide 
 | pro | con |
 | --- | --- |
 | less total weight | more moment of inertia |
-| relatively slow | - |
-| relatively less acurate | -|
+| - | relatively slow |
+| - | relatively less acurate |
 
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/situatie1.png)
