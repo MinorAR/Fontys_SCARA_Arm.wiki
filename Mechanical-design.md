@@ -39,7 +39,7 @@ An other idea was to add multiple axis by adding joints with arms.
 
 | pro | con |
 | --- | --- |
-| Less moment of inertia | More weight |
+| more moment of inertia | Less weight than the extra axis on the base |
 | 
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/situatie3.png)
