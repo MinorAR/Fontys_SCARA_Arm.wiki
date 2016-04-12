@@ -44,4 +44,7 @@ An other idea was to add multiple axis by adding joints with arms. This gives th
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/situatie3.png)
 
+# Eventual choice
+After some discussion the second option was chosen for our project. This is the option with the extra z axis at the base of the scara arm. We think that this option suits our needs the best. We think we can move around more easily with less moment of inertia.
+
 
