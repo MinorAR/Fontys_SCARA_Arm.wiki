@@ -36,6 +36,16 @@ Type: Dynamixel MX-64
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Dynamixel_MX-64-spec.png)
 
+# Additional materials supplied by Fontys
+
+Besides the SCARA arm some other materials are available within Fontys, an overview of those materials is given below to verify they are suitable for our application. 
+
+## Linear guide
+
+| **Type:**              | THK SKR33__A (Where XX is the length code) |
+| **Available strokes:** | 195mm & 395mm							  |
+
+
 # Breakdown of work
 
 The mechanical work to be done to make the existing SCARA arm suited for the desired application can be broken down into some subtasks: 
