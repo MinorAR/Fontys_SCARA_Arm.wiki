@@ -36,8 +36,9 @@ Type: Dynamixel MX-64 / MX-64AT
 Communication: TTL
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Dynamixel_MX-64-spec.png)
-[More information](http://support.robotis.com/en/product/dynamixel/mx_series/mx-64.htm)
-[More information](http://support.robotis.com/en/product/dynamixel/mx_series/mx-64at_ar.htm)
+[More information](http://support.robotis.com/en/product/dynamixel/mx_series/mx-64.htm) MX-64
+
+[More information](http://support.robotis.com/en/product/dynamixel/mx_series/mx-64at_ar.htm) MX-64AT 
 
 # Additional materials supplied by Fontys
 
