@@ -32,20 +32,96 @@ The complete setup at the end of the project will be 5DOF (x, y, z, rz, ry) leav
 
 # Specifications motors
 
-Type: Dynamixel MX-64
+Type: Dynamixel MX-64 / MX-64AT
+Communication: TTL
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Dynamixel_MX-64-spec.png)
+[More information](http://support.robotis.com/en/product/dynamixel/mx_series/mx-64.htm)
+[More information](http://support.robotis.com/en/product/dynamixel/mx_series/mx-64at_ar.htm)
 
 # Additional materials supplied by Fontys
 
 Besides the SCARA arm some other materials are available within Fontys, an overview of those materials is given below to verify they are suitable for our application. 
 
+## Dynamixel AX-12
+
+Type: Dynamixel AX-12+
+Communication: TTL
+
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Dynamixel_AX-12-spec.png)
+[More information](http://support.robotis.com/en/product/dynamixel/ax_series/dxl_ax_actuator.htm)
+
+This motor will be used to control Ry, so will only be loaded with the end effector (for the demonstrator this will be something like a paint brush). 
+
+Analysis:
+
+* Motor runs on the same communication interface as the MX-64's so it can be chained
+* Motor strength and speed are more than sufficient for the end effector
+
 ## Linear guide
 
-| **Type:**              | THK SKR33__A (Where XX is the length code) |
-| ---------------------- | ------------------------------------------ |
-| **Available strokes:** | 195mm & 395mm							  |
+Type: THK KR33 06 A 500L
+Motor: Paravex RS240B
 
+Specifications linear guide:
+
+| Spec | Value | Unit |
+| :--- | :---: | :--- |
+| Stroke | 400 | mm |
+| Lead | 6 | mm |
+| Shaft diameter | 10 | mm |
+| Axial load | 1790 | N |
+| Ma | 166 | Nm |
+| Mb | 166 | Nm |
+| Mc | 428 | Nm |
+| Speed | 470 | mm /s | 
+
+Specifications motor:
+
+| Spec | Value | Unit |
+| :--- | :---: | :--- |
+| Low speed torque | 0.39 | Nm |
+| Permanent current at low speed | 6 | A |
+| Supply voltage with loaded motor | 28 | V |
+| Definition speed | 3000 | rpm |
+
+Analysis: 
+
+* Static load of the arm is 38.3 N, so the linear guide is strong enough
+* Static load moment of arm is ± 17.4 Nm, so the linear guide is strong enough 
+* Necessary torque of the motor is T = F * (lead / (2 * pi * 0.9)); 0.9 is the estimated efficiency of a ball screw unit, using F = 50 for safety margin, T = 0.05 Nm
+* No controllers are available within fontys for the supplied motor
+
+Conclusion:
+
+* The linear guide is suitable for this project
+* It might be a better solution to swap the motor for (for example) another dynamixel MX-64 because this connects to the motor control chain directly
+
+## Linear encoder
+
+Encoder: Heidenhain LS403C [More information](http://www.heidenhain.nl/nl_NL/documentatie-informatief/infobase/)
+Controller: Heidenhain signal converter [More information](http://www.heidenhain.nl/nl_NL/documentatie-informatief/infobase/)
+
+Specifications (of total unit):
+
+| Spec | Value | Unit |
+| :--- | :---: | :--- |
+| Power supply | 5 | V |
+| Output levels | TTL | |
+| Measuring length | 420 | mm | 
+| Resolution | 0.02 | mm | 
+| Accuracy | ±0.005 | mm |
+
+This encoder is a linear incremental encoder which outputs two current signals. The controller is a PCB which converts these current signals to a quadrature encoder signal on TTL level. 
+
+Analysis: 
+
+* The encoder can be used, together with for example an arduino to connect it to the ROS pc
+* Downside is that the encoder is not absolute which calls for additional 
+
+Conclusion: 
+
+* An absolute encoder is preffered, however when this is not desired by the customer due to the higer cost, this encoder is suitable
 
 # Breakdown of work
 
