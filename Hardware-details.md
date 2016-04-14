@@ -43,6 +43,7 @@ Besides the SCARA arm some other materials are available within Fontys, an overv
 ## Linear guide
 
 | **Type:**              | THK SKR33__A (Where XX is the length code) |
+| ---------------------- | ------------------------------------------ |
 | **Available strokes:** | 195mm & 395mm							  |
 
 
