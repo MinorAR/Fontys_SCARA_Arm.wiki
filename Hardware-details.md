@@ -35,6 +35,8 @@ The complete setup at the end of the project will be 5DOF (x, y, z, rz, ry) leav
 Type: Dynamixel MX-64 / MX-64AT
 Communication: TTL
 
+IMPORTANT NOTICE: The motors have an internal 1:2 gear ratio to the arm!
+
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Dynamixel_MX-64-spec.png)
 [More information](http://support.robotis.com/en/product/dynamixel/mx_series/mx-64.htm) MX-64
 
