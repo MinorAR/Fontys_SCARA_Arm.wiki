@@ -38,6 +38,7 @@ Communication: TTL
 IMPORTANT NOTICE: The motors have an internal 1:2 gear ratio to the arm!
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Dynamixel_MX-64-spec.png)
+
 [More information](http://support.robotis.com/en/product/dynamixel/mx_series/mx-64.htm) MX-64
 
 [More information](http://support.robotis.com/en/product/dynamixel/mx_series/mx-64at_ar.htm) MX-64AT 
@@ -52,6 +53,7 @@ Type: Dynamixel AX-12+
 Communication: TTL
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Dynamixel_AX-12-spec.png)
+
 [More information](http://support.robotis.com/en/product/dynamixel/ax_series/dxl_ax_actuator.htm)
 
 This motor will be used to control Ry, so will only be loaded with the end effector (for the demonstrator this will be something like a paint brush). 
@@ -92,8 +94,8 @@ Analysis:
 
 * Static load of the arm is 38.3 N, so the linear guide is strong enough
 * Static load moment of arm is ± 17.4 Nm, so the linear guide is strong enough 
-* Necessary torque of the motor is T = F * (lead / (2 * pi * 0.9)); 0.9 is the estimated efficiency of a ball screw unit, using F = 50 for safety margin, T = 0.05 Nm
-* No controllers are available within fontys for the supplied motor
+* Necessary torque of the motor is T = F * (lead / (2 * pi * 0.9)); 0.9 is the estimated efficiency of a ball screw unit, using F = 50 for safety margin, T = 0.05 Nm so the motor is strong enough
+* No controllers are available within Fontys for the supplied motor
 
 Conclusion:
 
@@ -103,6 +105,7 @@ Conclusion:
 ## Linear encoder
 
 Encoder: Heidenhain LS403C [More information](http://www.heidenhain.nl/nl_NL/documentatie-informatief/infobase/)
+
 Controller: Heidenhain signal converter [More information](http://www.heidenhain.nl/nl_NL/documentatie-informatief/infobase/)
 
 Specifications (of total unit):
@@ -120,7 +123,7 @@ This encoder is a linear incremental encoder which outputs two current signals. 
 Analysis: 
 
 * The encoder can be used, together with for example an arduino to connect it to the ROS pc
-* Downside is that the encoder is not absolute which calls for additional 
+* Downside is that the encoder is not absolute which calls for additional hardware
 
 Conclusion: 
 
