@@ -46,7 +46,6 @@ For making a system a virtual machine on the computer is used for running the so
 
 **Process:**
 
-https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/process%20digitaal.PNG
-
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/process%20digitaal.PNG)
 
 
