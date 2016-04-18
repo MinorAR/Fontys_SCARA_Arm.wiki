@@ -6,7 +6,7 @@
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/header.png)
 
-# **System requirements**
+# **System Requirements**
 First a set of requirements is made and discussed with the customer to get a better view of how the project will be. These requirements are divided in mechanical, electrical, and software parts. 
 
 **Mechanical**
@@ -33,4 +33,10 @@ First a set of requirements is made and discussed with the customer to get a bet
 *	The programming language will be c++.
 *	For documentation an online github will be used. 
  
+
+
+# System engineering
+
+System engineering is used to get an overview of the project and for understanding complexity. Making a system divided in subsystems makes it possible to zoom in into details of the project and it will give an helicopter view from the project in global lines. 
+For making a system a virtual machine on the computer is used for running the software, which is Rhapsody. This runs on Windows XP. Rhapsody is a program with tools which makes it possible to make block diagrams of the system. The language used for this system is called SysML.
 
