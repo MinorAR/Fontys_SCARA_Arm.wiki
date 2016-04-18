@@ -6,30 +6,31 @@
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/header.png)
 
-# System requirements
+# **System requirements**
 First a set of requirements is made and discussed with the customer to get a better view of how the project will be. These requirements are divided in mechanical, electrical, and software parts. 
-Mechanical
 
-•	The system will be mounted on a frame to hold the robot arm.
-•	The system will have a space to place an object of 300x300x300 mm.
-•	The movement over the surface will be done with a SCARA arm.
-•	The SCARA arm will get a third axis to move in three dimensions. 
-•	A demo end-effector will be placed to demonstrate the robot.
-•	The end effector will have a fifth axis for following objects with radius. 
-•	A 3d vision sensor will be used to scan the object.
-•	The maximum weight of the arm will be 5 kg which is given by customer. 
+**Mechanical**
 
-Electrical
+*	The system will be mounted on a frame to hold the robot arm.
+*	The system will have a space to place an object of 300x300x300 mm.
+*	The movement over the surface will be done with a SCARA arm.
+*	The SCARA arm will get a third axis to move in three dimensions. 
+*	A demo end-effector will be placed to demonstrate the robot.
+*	The end effector will have a fifth axis for following objects with radius. 
+*	A 3d vision sensor will be used to scan the object.
+*	The maximum weight of the arm will be 5 kg which is given by customer. 
 
-•	The robot will have 5 dynamixel RX-64 motors to power the arm.
-•	The input for the RX-64 motors is 12-18.5V (recommended 14.8V)
-•	A computer will control the system.
+**Electrical**
 
-Software
+*	The robot will have 5 dynamixel RX-64 motors to power the arm.
+*	The input for the RX-64 motors is 12-18.5V (recommended 14.8V)
+*	A computer will control the system.
 
-•	To control the robot, the robot will be programmed in ROS Indigo.
-•	Linux Ubuntu operating system will be used to drive ROS Indigo.
-•	The programming language will be c++.
-•	For documentation an online github will be used. 
+**Software**
+
+*	To control the robot, the robot will be programmed in ROS Indigo.
+*	Linux Ubuntu operating system will be used to drive ROS Indigo.
+*	The programming language will be c++.
+*	For documentation an online github will be used. 
  
 
