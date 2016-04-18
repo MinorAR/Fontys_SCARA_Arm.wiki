@@ -8,10 +8,14 @@
 
 # System requirements
 First a set of requirements is made and discussed with the customer to get a better view of how the project will be. These requirements are divided in mechanical, electrical, and software parts. 
-Mechanical 
+Mechanical
+ 
 •	The system will be mounted on a frame to hold the robot arm.
+
 •	The system will have a space to place an object of 300x300x300 mm.
+
 •	The movement over the surface will be done with a SCARA arm.
+
 •	The SCARA arm will get a third axis to move in three dimensions. 
 •	A demo end-effector will be placed to demonstrate the robot.
 •	The end effector will have a fifth axis for following objects with radius. 
