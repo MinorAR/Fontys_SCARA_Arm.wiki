@@ -10,6 +10,7 @@
 * [[Hardware control system documentation]]
 * [[Vision & surface detection|Vision-&-Surface-detection]]
 * [[System integration]]
+* [[Safety requirerments]]
 
 ***
 # Fontys SCARA Arm wiki!
