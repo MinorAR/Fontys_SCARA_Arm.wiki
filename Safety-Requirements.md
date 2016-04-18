@@ -4,7 +4,7 @@ To make sure nobody will get crushed or get hit by the arm there will be various
 Dimensions of the cage
 The dimensions of the cage will be decided on the movement of the arm, this will be simulated and be looked at so the arm has the freedom to move around the object. The dimension of the cage will be 200 millimetres around the minimal safety zone of the robot to ensure it doesn’t hit anything.
 
-![safety zone]()
+![safety zone](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Safety%20Zone.png)
  
 ##Emergency stop   
 The emergency stop will be a standard red button with yellow background which will be placed on the outside of the cage. Therefor the robot can be shutdown easy when going haywire. Also the emergency stop has to be easily accessible and a logically placed. When the emergency stop is pressed the robot will stop moving and stay in this position to ensure nothing gets crushed or increase damage 
