@@ -31,3 +31,10 @@ Make the Catkin workspace:
 Source the install file:
 
 `$ source /opt/ros/indigo/setup.bash`
+
+## Installing ROS packages
+Install Openni camera and launch packages:
+
+`sudo apt-get install ros-indigo-openni-camera ros-indigo-openni-launch`
+
+Note: for Kinect 1 it can be that you have to follow steps 1-3 from this [guide](http://www.20papercups.net/programming/kinect-on-ubuntu-with-openni/) to install Openni
