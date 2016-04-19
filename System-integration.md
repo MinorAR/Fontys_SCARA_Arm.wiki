@@ -48,4 +48,7 @@ For making a system a virtual machine on the computer is used for running the so
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/process%20digitaal.PNG)
 
+**Global electrical block diagram for set up:**
+
+![]()
 
