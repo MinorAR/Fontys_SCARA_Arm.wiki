@@ -22,7 +22,7 @@ install git:
 ## Installing ROS workspace
 Clone the github repository (home directory preferred):
 
-`$ git clone https://github.com/MinorAR/Fontys_SCARA_Arm.git`
+`$ git clone --recursive https://github.com/MinorAR/Fontys_SCARA_Arm.git`
 
 Make the Catkin workspace:
 
