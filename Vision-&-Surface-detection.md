@@ -69,14 +69,13 @@ For controlling the hardware, the data is send to Moveit package of the scara ha
 [Source](http://rosindustrial.org/news/2016/1/13/3d-camera-survey)
 
 ## Comparison scoring table
-Under Construction
-
-| 3D camera | Depth Range | 3D resolution | **Total** |
+Score 1-5
+| 3D camera | Depth Range | 3D resolution | ROS drivers | **Total** |
 | --- | --- | --- | --- | --- |
-| **Multiplier:** | 4 | 3 | - |
-| [XtionPro live / Kinect 1](#asus-xtionpro-live) | 3(12) | 3(9) | 21 |
-| [Kinect 2](#microsoft-kinect-20) | 4(16) | 3(9) | 25 |
-| [ZED stereocamera](#stereolabs-zed) | 2(8) | 4(12) | 20 |
+| **Multiplier:** | 4 | 3 | 3 | - |
+| [XtionPro live / Kinect 1](#asus-xtionpro-live) | 3(12) | 3(9) | 4(12) | 33 |
+| [Kinect 2](#microsoft-kinect-20) | 4(16) | 3(9) | 2(6) | 31 |
+| [ZED stereocamera](#stereolabs-zed) | 2(8) | 4(12) | 3(9) | 29 |
 
 ## Asus XtionPro Live
 ![ASUS® XtionPro™ Live](http://static1.squarespace.com/static/51df34b1e4b08840dcfd2841/t/5699636e1c121004ba2524be/1452893039087/?format=200w)
