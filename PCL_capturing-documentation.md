@@ -13,6 +13,7 @@ The pointcloud has to be captured and processed in the pcl_capturing node.
 
 # Global flowchart
 The program is within a for loop to execute the steps 4 times (on different positions).
+
 1. Move to goal position with Moveit signal.
 
 2. Call callback to capture pointcloud from subscribed topic.
