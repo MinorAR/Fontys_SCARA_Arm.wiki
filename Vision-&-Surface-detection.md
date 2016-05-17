@@ -35,13 +35,12 @@ From the [Scan n plan](http://rosindustrial.org/scan-n-plan/) website there are 
 
 | [Sensor layer](#sensor-layer) | [Pointcloud layer](#pointcloud-layer) | [Slicer](#slicer) | [Pathplanner](#pathplanner) |[Hardware layer](#hardware-layer) |
 | --- | --- | --- | --- | --- |
-| Kinect 1 | ROS pcl cpp program | ROS cpp program | ROS cpp program | SCARA moveit |
+| Kinect 1 | PCL_capturing | ROS cpp program | ROS cpp program | SCARA moveit |
 | Asus Xtion | 
-| ZED stereocamera | 
 
 ## Sensor layer
 
-For the modularity of the system there is a seperate sensor layer so the that a sensor can be replaced.
+For the modularity of the system there is a seperate sensor layer so the that a kinect 1 or xtion can be used.
 
 ## Pointcloud layer
 
