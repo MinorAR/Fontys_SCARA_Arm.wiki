@@ -54,6 +54,7 @@ With this choice we needed to place our object against the wall. This way the sy
 
 CAD model of the frame structure:
 
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/foto%20frame%20cad.png)
 
 
 
