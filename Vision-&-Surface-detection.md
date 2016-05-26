@@ -63,6 +63,7 @@ For controlling the hardware, the data is send to Moveit package of the scara ha
 
 ## Comparison scoring table
 Score 1-5
+
 | 3D camera | Depth Range | 3D resolution | ROS drivers | **Total** |
 | --- | --- | --- | --- | --- |
 | **Multiplier:** | 4 | 3 | 3 | - |
