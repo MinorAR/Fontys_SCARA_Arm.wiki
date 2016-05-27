@@ -28,6 +28,7 @@ Clone the github repository (home directory preferred):
 From the base directory (Fontys_SCARA_Arm). 
 
 `$ rosdep install --from-path . --ignore-src --rosdistro=indigo`
+
 `$ catkin_make`
 
 ## Install dynamixel_hr
@@ -36,7 +37,9 @@ This library is necessary for the connection to the dynamixels.
 From the base directory (Fontys_SCARA_Arm): 
 
 `$ cd additional_code/dynamixel_hr`
+
 `$ sudo python setup.py install`
+
 `$ rm -rf build/`
 
 ## Add yourself to the dialout group
