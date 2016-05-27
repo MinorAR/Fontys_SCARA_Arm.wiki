@@ -17,24 +17,34 @@ Start with installing ROS Indigo:
 
 install git:
 
-`$ sudo apt-get install git`
+`$ sudo apt-get install git gitk git-gui`
 
 ## Installing ROS workspace
 Clone the github repository (home directory preferred):
 
 `$ git clone --recursive https://github.com/MinorAR/Fontys_SCARA_Arm.git`
 
-Make the Catkin workspace:
+## Install dependencies & compile
+From the base directory (Fontys_SCARA_Arm). 
 
+`$ rosdep install --from-path . --ignore-src --rosdistro=indigo`
 `$ catkin_make`
 
-Source the install file:
+## Install dynamixel_hr
+This library is necessary for the connection to the dynamixels. 
 
-`$ source /opt/ros/indigo/setup.bash`
+From the base directory (Fontys_SCARA_Arm): 
 
-## Installing ROS packages
-Install Openni camera and launch packages:
+`$ cd additional_code/dynamixel_hr`
+`$ sudo python setup.py install`
+`$ rm -rf build/`
 
-`sudo apt-get install ros-indigo-openni-camera ros-indigo-openni-launch`
+## Add yourself to the dialout group
+Otherwise you will get errors when connecting to the arduino / dynamixels
 
-Note: for Kinect 1 it can be that you have to follow steps 1-3 from this [guide](http://www.20papercups.net/programming/kinect-on-ubuntu-with-openni/) to install Openni
+Replace USER with your username, log out and log in to make this effective!
+
+`$ sudo adduser USER dialout`
+
+## To be able to edit the code on the Arduino
+[Install rosserial for the Arduino IDE](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
