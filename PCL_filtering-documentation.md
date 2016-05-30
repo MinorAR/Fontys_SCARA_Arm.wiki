@@ -42,6 +42,106 @@ Check if ros node can still run and spin.
         }
 }
 `````
+## cloud_cb (callback) function
+
+cloud_cb (cb = callback) will filter the pointcloud. define nodehandle object and define pointclouds, and convert input to pointxyz type.
+
+``````````
+void cloud_cb(const pcl::PCLPointCloud2ConstPtr& input)
+{
+  ros::NodeHandle nh;
+  pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_converted (new pcl::PointCloud<pcl::PointXYZ> );
+  pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_pass (new pcl::PointCloud<pcl::PointXYZ>);
+  pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_stat (new pcl::PointCloud<pcl::PointXYZ>);
+  pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_voxel (new pcl::PointCloud<pcl::PointXYZ>);
+
+  // convert pointcloud2 to pointxyz
+  pcl::fromPCLPointCloud2(*input, *cloud_converted);
+```````````
+Define start and finish booleans and get parameters from ROS parameter server and check if the filtering may start. 
+````````````````````
+  bool start;
+  nh.getParam("/pcl_capturing/finished" , start);
+  bool finished;
+  nh.getParam("/pcl_filtering/finished" , finished);
+
+  if (start == false && finished == false)
+  {
+	std::cerr << "pcl_filtering: start signal NOT received" << std::endl;
+  	return;
+  }
+  else if (cloud_converted == 0)
+  {
+        std::cerr << "pcl_filtering: input is empty" << std::endl;
+	return;
+  }
+  else
+  {
+        std::cerr << "pcl_filtering: start" << std::endl;
+  }
+````````````````````
+Write message to terminal, apply passthrough filter with parameter from ros parameter server (to adjust parameters without recompiling the programm) 
+
+```````````````````````
+  std::cerr << "PointCloud before filtering: " << cloud_converted->width * cloud_converted->height << " data points." << std::endl;
+
+  //pass through filter
+  float xmin, xmax, ymin, ymax, zmin, zmax;
+  nh.getParam("/pcl_filtering/xmin", xmin);
+  nh.getParam("/pcl_filtering/xmax", xmax);
+  nh.getParam("/pcl_filtering/ymin", ymin);
+  nh.getParam("/pcl_filtering/ymax", ymax);
+  nh.getParam("/pcl_filtering/zmin", zmin);
+  nh.getParam("/pcl_filtering/zmax", zmax);
+
+  pcl::PassThrough<pcl::PointXYZ> pass_through_filter;
+  pass_through_filter.setInputCloud (cloud_converted);
+
+  pass_through_filter.setFilterFieldName ("x");
+  pass_through_filter.setFilterLimits (xmin, xmax);
+  pass_through_filter.setFilterFieldName ("y");
+  pass_through_filter.setFilterLimits (ymin, ymax);
+  pass_through_filter.setFilterFieldName ("z");
+  pass_through_filter.setFilterLimits (zmin, zmax);
+  pass_through_filter.filter (*cloud_pass);
+```````````````````````
+
+To filter noise out of the pointcloud [More information](http://pointclouds.org/documentation/tutorials/statistical_outlier.php#statistical-outlier-removal)
+
+```````
+  //statistical ourlier removal filter
+  pcl::StatisticalOutlierRemoval<pcl::PointXYZ> stat;
+  stat.setInputCloud (cloud_pass);
+  stat.setMeanK (50);
+  stat.setStddevMulThresh (1.0);
+  stat.filter (*cloud_stat);
+```````
+
+A voxelgrid filter will be applied to reduce the amount of points with a grid of points 1cm from each other.
+
+`````
+  //voxel grid filter
+  pcl::VoxelGrid<pcl::PointXYZ> voxel;
+  voxel.setInputCloud(cloud_stat);
+  voxel.setLeafSize(0.01f, 0.01f, 0.01f);
+  voxel.filter(*cloud_voxel);
+`````
+
+The filtering is done now, a info message is sent and the cloud will be published and the finished parameter is set to true and the node is waiting for shutdown.
+
+``````````
+  std::cerr << "PointCloud after filtering: " << cloud_voxel->width * cloud_voxel->height << " data points." << std::endl;
+
+  // Publish the data
+  pub.publish(cloud_voxel);
+  ros::param::set("/pcl_filtering/finished", true);
+
+  // wait for shutdown
+  ros::waitForShutdown();
+}
+``````````
+
+
 
 
  
