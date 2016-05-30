@@ -22,9 +22,11 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Introduction](#introduction)
+- [Global flowchart](#global-flowchart)
 - [Project information](#project-information)
 - [Project context](#project-context)
 - [Project goals](#project-goals)
+  - [Optional Project goals:](#optional-project-goals)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
