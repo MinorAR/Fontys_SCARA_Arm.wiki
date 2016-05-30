@@ -1,26 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Basic overview](#basic-overview)
-- [MoveIt overview](#moveit-overview)
-- [Control interface](#control-interface)
-- [Hardware interface](#hardware-interface)
-  - [Robot feedback](#robot-feedback)
-  - [Robot control](#robot-control)
-    - [Implementation based on the _dynamixel_meta_controller_ package](#implementation-based-on-the-_dynamixel_meta_controller_-package)
-    - [Implementation based on _ros_control_](#implementation-based-on-_ros_control_)
-- [Breakdown of work](#breakdown-of-work)
-- [Simulation](#simulation)
-  - [The model](#the-model)
-  - [The bringup package](#the-bringup-package)
-  - [The control package](#the-control-package)
-  - [The MoveIt package](#the-moveit-package)
-  - [Kinematics plugin](#kinematics-plugin)
-- [Current state](#current-state)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # Basic overview
 
 The SCARA arm's motion is controlled using a ROS based control system. 

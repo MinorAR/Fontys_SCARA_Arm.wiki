@@ -4,6 +4,8 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Introduction](#introduction)
+- [Global flowchart](#global-flowchart)
+- [Vision & surface detection software design](#vision-&-surface-detection-software-design)
 - [Hardware abstraction model](#hardware-abstraction-model)
   - [Sensor layer](#sensor-layer)
   - [Pointcloud layer](#pointcloud-layer)
@@ -16,7 +18,6 @@
   - [Microsoft Kinect 2.0](#microsoft-kinect-20)
   - [Stereolabs ZED](#stereolabs-zed)
 - [3D sensor placing](#3d-sensor-placing)
-  - [on the arm or on the frame?](#on-the-arm-or-on-the-frame)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

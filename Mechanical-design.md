@@ -1,18 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Mechanical design](#mechanical-design)
-  - [Different constructions](#different-constructions)
-    - [Extra axis on the end of the arm](#extra-axis-on-the-end-of-the-arm)
-    - [Extra axis on the base](#extra-axis-on-the-base)
-    - [extra axis in the form of joints with an arm](#extra-axis-in-the-form-of-joints-with-an-arm)
-  - [Concept selection](#concept-selection)
-    - [the choice](#the-choice)
-    - [The object](#the-object)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # Mechanical design
 In this chapter you will find information about the mechanical design of the C.A.S project. Click <a href="https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/Hardware-details">here</a> to find out more about the scara arm.  
 

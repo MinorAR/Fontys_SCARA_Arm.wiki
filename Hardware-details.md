@@ -2,17 +2,6 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Description](#description)
-- [Pictures](#pictures)
-- [Dimensions](#dimensions)
-- [Specifications motors](#specifications-motors)
-- [Additional materials supplied by Fontys](#additional-materials-supplied-by-fontys)
-  - [Dynamixel AX-12](#dynamixel-ax-12)
-  - [Linear guide](#linear-guide)
-  - [Linear encoder](#linear-encoder)
-- [Breakdown of work](#breakdown-of-work)
-- [Additional information](#additional-information)
-
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/header.png)
