@@ -34,6 +34,13 @@ From the base directory (Fontys_SCARA_Arm).
 
 `$ catkin_make`
 
+## Install DynamixelSDK
+Move to the SDK directory (from the base directory Fontys_SCARA_Arm):
+
+`$ cd additional_code/DynamixelSDK/`
+
+Follow [this tutorial](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/wiki/3.2.2-Linux) to install the library.
+
 ## Install dynamixel_hr
 This library is necessary for the connection to the dynamixels. 
 
