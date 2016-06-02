@@ -50,7 +50,7 @@ From the base directory (Fontys_SCARA_Arm):
 
 `$ sudo python setup.py install`
 
-`$ rm -rf build/`
+`$ sudo rm -rf build/`
 
 ## Add yourself to the dialout group
 Otherwise you will get errors when connecting to the arduino / dynamixels
