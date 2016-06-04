@@ -28,6 +28,21 @@ Steps in for loop:
 
 6. Publish pointcloud to pointcloud_captured topic.
 
+#dependencies 
+
+The following dependencies are needed for the pcl_capturing package:
+
+`````
+roscpp 
+rospy 
+std_msgs 
+message_runtime
+geometry_msgs
+`````
+
+To run the package with a Asus xtion the [openni2_launch](http://wiki.ros.org/openni2_launch) and openni2_camera (or openni for kinect 1) are needed to run the package, int he scara_setup_bringup package is a launchfile called scara_setup_pcl.launch where all packages will be launch that are needed.
+
+
 #Launchfile breakdown
 
 This piece of launchfile is included by the topic, it starts the node and set the input to /camera/depth/points topic (openni2 default topic)
