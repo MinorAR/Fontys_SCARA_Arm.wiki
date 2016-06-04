@@ -12,11 +12,12 @@
 The pointcloud has to be captured and processed in the pcl_capturing node.
 
 # Global flowchart
-The program is within a for loop to execute the steps 4 times (on different positions).
+The program is within a for loop to execute the steps four times (on different positions).
+Steps in for loop:
 
 1. Move to goal position with Moveit signal.
 
-2. Call callback to capture pointcloud from subscribed topic.
+2. capture pointcloud
 
 3. Rough pass through filter
 
@@ -24,9 +25,9 @@ The program is within a for loop to execute the steps 4 times (on different posi
 
 5. Merge pointclouds.
 
-6. Publish pointcloud to topic.
+6. Publish pointcloud to pointcloud_captured topic.
 
-Next loop
+
 
 #Code breakdown
 
