@@ -28,7 +28,7 @@ Steps in for loop:
 
 6. Publish pointcloud to pointcloud_captured topic.
 
-#dependencies 
+#Dependencies 
 
 The following dependencies are needed for the pcl_capturing package:
 
