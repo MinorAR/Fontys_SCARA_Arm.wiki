@@ -51,10 +51,10 @@ Start service to position arm
 ```
 Set the finished status to false on the ros parameter server (so pcl_filtering can`t start untill pcl_capturing is finished)
 
-``
- // set finish status to false
-  ros::param::set("pcl_capturing/finished", false);
-``
+```
+// set finish status to false
+ros::param::set("pcl_capturing/finished", false);
+```
 
 Print a message on the terminal that pcl_capturing is started
 
@@ -103,5 +103,130 @@ Init objects for pass-through filter, ros time and transformlistener
   // transform object
   tf::TransformListener listener;
 ```````
+
+Check if ros node can run, while that is true run for loop.
+
+```
+// main for loop while ros node is ok  
+  while (ros::ok())
+  {
+```
+
+make for loop that loops four times, one for every position, and print on the terminal which goal (0-3).
+
+````
+// run four times to capture four pointclouds
+  	for (int i = 0; i < 4; i++)
+  		{
+  		std::cerr << "Move to goal: " << i << std::endl;
+````
+
+send a request to the service for positioning the arm and get feedback if there a error.
+
+````````````
+// move to goal
+		srv.request.pose.position.x = posX[i];
+		srv.request.pose.position.y = posY[i];
+		srv.request.pose.position.z = posZ[i];
+		srv.request.pose.orientation.x = oriX[i];
+		srv.request.pose.orientation.y = oriY[i];
+		srv.request.pose.orientation.z = oriZ[i];
+		srv.request.pose.orientation.w = oriW[i];
+		if(!client.call(srv))
+			{
+			ROS_INFO("There was some error on the service call");
+			}
+````````````
+
+Wait for a message from the MoveGroupActionResult for max 50 seconds, print if goal is reached then sleep for 7 seconds because the linear axle rolls out (move group action result is given within a specified tolerance)
+
+`````
+// sleep /wait to reach position
+		ros::topic::waitForMessage<moveit_msgs::MoveGroupActionResult>("/move_group/result", ros::Duration(50.0));
+		std::cerr << "Goal Reached: " << i << std::endl;
+  		sleep(7);
+`````
+
+Now the position is reached and will be waited for max 5 seconds for a input pointcloud on the input topic
+
+```
+// position reached, capture pointcloud now
+		// wait for input cloud for 5 sec
+		input_cloud = ros::topic::waitForMessage<sensor_msgs::PointCloud2>("input", ros::Duration(5.0));
+```
+
+Now the pointcloud2 type will be converted to cloud_converted of type pointXYZ
+
+```
+// convert pointcloud2 to pointxyz
+    		//pcl::fromPCLPointCloud2(*input_cloud, *cloud_converted);
+		pcl::fromROSMsg(*input_cloud, *cloud_converted);
+```
+
+now the converted cloud will be filtered by a rough pass-through filter because point further away are not necessary and will processing time later on.
+
+`````````
+// (rough) pass through filter
+    		pass_through_filter.setInputCloud (cloud_converted);
+    		pass_through_filter.setFilterFieldName ("x");
+    		pass_through_filter.setFilterLimits (-1,1);
+    		pass_through_filter.setFilterFieldName ("y");
+    		pass_through_filter.setFilterLimits (-1,1);
+    		pass_through_filter.setFilterFieldName ("z");
+    		pass_through_filter.setFilterLimits (-1,1);
+   		pass_through_filter.filter (cloud_pass);
+`````````
+
+Now the roughly filtered pointcloud will be transformed according to the camera position. first the transform time will be set to moment when executed in ros, then there will we waited for a transform for max 5 seconds and if a transform is found the pointcloud will be transformed.
+
+``````
+// set now (ros::Time) for transform pointcloud
+		now = ros::Time::now();
+		// wait max 5 sec for transform
+    		listener.waitForTransform("/world", "/camera_link", now, ros::Duration(5.0));
+    		// transform pointcloud
+    		pcl_ros::transformPointCloud ("/camera_link", cloud_pass , cloud_tf, listener);
+``````
+
+After the transform of the pointcloud it can be merged with the other pointclouds, if the cloud_merged is empty it will take over the transformed pointcloud otherwise it will add the cloud to it.
+
+``````````
+	// merge pointcloud
+        	if (cloud_merged.points.size () == 0)
+    			{
+			cloud_merged = cloud_tf;
+    			std::cerr << "first cloud" << std::endl;
+    			}
+    		else
+    			{
+    			cloud_merged += cloud_tf;
+    			std::cerr << "cloud added" << std::endl;
+    			}
+``````````
+
+Now the pointcloud can published to the pointcloud_captured topic. and the for loop ends here and will loop for the next position.
+
+```
+	// publish pointcloud
+    		pub_.publish (cloud_merged);
+    		}
+```
+
+When the for loop has done four cycles it will print a finished message and set it finished parameter on the ros parameter server to true so the pcl_filtering can start. after that it waits for ros to shut it down.
+
+``````
+std::cerr << "PCL_capturing Finished" << std::endl;
+	// set finish status to true
+  	ros::param::set("pcl_capturing/finished", true);
+        // wait for ros to shutdown this node
+	ros::waitForShutdown();	
+  }
+``````
+
+
+
+
+
+
 
 
