@@ -28,7 +28,21 @@ Steps in for loop:
 
 6. Publish pointcloud to pointcloud_captured topic.
 
+#Launchfile breakdown
 
+This piece of launchfile is included by the topic, it starts the node and set the input to /camera/depth/points topic (openni2 default topic)
+
+````````
+<launch>
+<node
+        name="pcl_capturing"
+        pkg="pcl_capturing"
+        type="pcl_capturing"
+        output="screen"
+        args="input:=/camera/depth/points">
+</node>
+</launch>
+````````
 
 #Code breakdown
 
