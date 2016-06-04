@@ -5,6 +5,7 @@
 
 - [Introduction](#introduction)
 - [Global flowchart](#global-flowchart)
+- [Code breakdown](#code-breakdown)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
