@@ -18,7 +18,7 @@ Steps in for loop:
 
 1. Move to goal position with Moveit signal.
 
-2. capture pointcloud
+2. Capture pointcloud
 
 3. Rough pass through filter
 
