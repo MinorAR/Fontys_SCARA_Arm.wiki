@@ -40,7 +40,7 @@ message_runtime
 geometry_msgs
 `````
 
-To run the package with a Asus xtion the [openni2_launch](http://wiki.ros.org/openni2_launch) and openni2_camera (or openni for kinect 1) are needed to run the package, int he scara_setup_bringup package is a launchfile called scara_setup_pcl.launch where all packages will be launch that are needed.
+To run the package with a Asus xtion the [openni2_launch](http://wiki.ros.org/openni2_launch) and openni2_camera (or openni for kinect 1) are needed to run the package, in the scara_setup_bringup package is a launchfile called scara_setup_pcl.launch where all packages will be launched that are needed.
 
 
 #Launchfile breakdown
