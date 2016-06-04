@@ -10,7 +10,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Introduction
-The pointcloud has to be captured and processed in the pcl_capturing node.
+For scanning a object the arm will be moved to four positions with this package and on that four position pointclouds will be captured, roughly filtered, transformed and merged by this pcl_capturing node.
 
 # Global flowchart
 The program is within a for loop to execute the steps four times (on different positions).
