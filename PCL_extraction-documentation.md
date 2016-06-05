@@ -14,6 +14,7 @@ When the pointcloud is captured and filtered there must be a tool path extracted
 
 # Global flowchart
 The extraction algorithm works as follows:
+
 1. When the PCL_filtering is finished it can start. 
 2. A normal direction of every point is calculated, is uses a algorithm from the pcl library.  
 3. Converting the input cloud to a search cloud and set the Y direction to zero.
