@@ -114,7 +114,7 @@ Write message to terminal, apply passthrough filter with parameter from ros para
   pass_through_filter.filter (*cloud_pass);
 ```````````````````````
 
-To filter noise out of the pointcloud [More information](http://pointclouds.org/documentation/tutorials/statistical_outlier.php#statistical-outlier-removal)
+To filter noise out of the pointcloud a statistical outlier filter is used. [More information](http://pointclouds.org/documentation/tutorials/statistical_outlier.php#statistical-outlier-removal)
 
 ```````
   //statistical ourlier removal filter
