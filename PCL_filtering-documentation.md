@@ -17,6 +17,10 @@ After the PCL_capturing the pointcloud will be filtered, this is necessary to fi
 4. voxel grid filter.
 5. publish pointcloud. 
 
+After the filtering you should see a difference between the captured pointcloud and the filtered pointcloud.
+
+![PCL_filtering](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Screenshot%20from%202016-06-09%2013:09:03.png)
+
 # Code breakdown
 ## Main function
 Init ros node with the name pcl_filtering and init nodehandle nh.
