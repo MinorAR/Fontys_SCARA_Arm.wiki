@@ -25,7 +25,7 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 
 # Hardware abstraction model
 
-| [Sensor layer](#sensor-layer) | [Pointcloud layer](#pointcloud-layer) | [Filtering](#filtering) | [Extraction](#Extraction) |[Hardware layer](#hardware-layer) |
+| [Sensor layer](#sensor-layer) | [Pointcloud layer](#pointcloud-layer) | [Filtering](#filtering) | [Extraction](#extraction) |[Hardware layer](#hardware-layer) |
 | --- | --- | --- | --- | --- |
 | Kinect 1 | PCL_capturing | PCL_filtering | PCL_extraction | SCARA moveit |
 | Asus Xtion | 
