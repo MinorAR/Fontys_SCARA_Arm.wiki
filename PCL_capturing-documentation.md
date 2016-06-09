@@ -32,6 +32,36 @@ The result of a scan is like the following image:
 
 ![PCL_capturing](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Screenshot%20from%202016-06-09%2013:08:11.png)
 
+#Pointcloud explanation 
+
+A pointcloud is a standard for storing points in space. In this project the pointXYZ standard is used which only stores XYZ coordinates and not also RGB information like the Pointcloud2 standard.
+The pointXYZ standard is as following:
+
+```````````````````
+# .PCD v0.7 - Point Cloud Data file format
+VERSION 0.7
+FIELDS x y z
+SIZE 4 4 4
+TYPE F F F
+COUNT 1 1 1
+WIDTH 3010
+HEIGHT 1
+VIEWPOINT 0 0 0 1 0 0 0
+POINTS 3010
+DATA ascii
+-0.6749562 0.98427832 0.17665471
+-0.67524374 0.99178362 0.17804694
+-0.68682039 1.008459 0.17632549
+-0.68468779 1.0109618 0.17673516
+-0.6755718 1.0159538 0.17294535
+-0.67276222 1.0200241 0.17610835
+-0.67581958 0.98566812 0.1854752
+-0.67508268 0.99201691 0.18456641
+-0.68943757 1.0099485 0.18278503
+```````````````````
+
+As you can see it begins with standard information and ends with XYZ coordinates.
+
 #Dependencies 
 
 The following dependencies are needed for the pcl_capturing package:
