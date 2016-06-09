@@ -6,6 +6,7 @@
 - [Installing ROS & Git](#installing-ros-&-git)
 - [Installing ROS workspace](#installing-ros-workspace)
 - [Install dependencies & compile](#install-dependencies-&-compile)
+- [Install DynamixelSDK](#install-dynamixelsdk)
 - [Install dynamixel_hr](#install-dynamixel_hr)
 - [Add yourself to the dialout group](#add-yourself-to-the-dialout-group)
 - [To be able to edit the code on the Arduino](#to-be-able-to-edit-the-code-on-the-arduino)

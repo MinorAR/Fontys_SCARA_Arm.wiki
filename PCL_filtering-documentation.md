@@ -4,6 +4,10 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Introduction](#introduction)
+- [Global flowchart](#global-flowchart)
+- [Code breakdown](#code-breakdown)
+  - [Main function](#main-function)
+  - [cloud_cb (callback) function](#cloud_cb-callback-function)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
