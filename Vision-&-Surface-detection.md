@@ -54,9 +54,10 @@ Also on the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/in
 
 ![](https://github.com/ros-industrial-consortium/bezier/blob/indigo-devel/bezier_library/doc/mesh_normals.jpg)
 [source](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#4-mesh-normals)
+
 ## Hardware layer
 
-For controlling the hardware, the data is send to Moveit package of the scara hardware
+For controlling the hardware, see the hardware control documentation on this wiki.
 
 # Comparison 3D sensor
 
