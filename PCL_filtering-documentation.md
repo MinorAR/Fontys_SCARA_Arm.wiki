@@ -125,7 +125,7 @@ To filter noise out of the pointcloud [More information](http://pointclouds.org/
   stat.filter (*cloud_stat);
 ```````
 
-A voxelgrid filter will be applied to reduce the amount of points with a grid of points 1cm from each other.
+A voxelgrid filter will be applied to reduce the amount of points with a grid of points 1cm from each other. [More information about voxel grid](http://pointclouds.org/documentation/tutorials/voxel_grid.php)
 
 `````
   //voxel grid filter
