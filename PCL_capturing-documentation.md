@@ -28,6 +28,10 @@ Steps in for loop:
 
 6. Publish pointcloud to pointcloud_captured topic.
 
+The result of a scan is like the following image:
+
+![PCL_capturing](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Screenshot%20from%202016-06-09%2013:08:11.png)
+
 #Dependencies 
 
 The following dependencies are needed for the pcl_capturing package:
