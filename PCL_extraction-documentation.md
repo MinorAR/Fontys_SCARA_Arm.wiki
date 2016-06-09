@@ -22,4 +22,8 @@ The extraction algorithm works as follows:
 5. Inside two for loops a path is made and with the kdtree there will be searched for the nearest neighbour of the path and from the nearest point the Y coordinate is extracted from the input cloud (not search cloud) also a visualisation is made of the points.
 6. when the for loops are finised the node wil wait for ros to shut it down.
 
+After the extraction the visualization it looks like this image:
+
+![PCL_extraction](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Screenshot%20from%202016-06-09%2013:09:58.png)
+
 # Code breakdown
