@@ -25,7 +25,7 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 
 # Hardware abstraction model
 
-| [Sensor layer](#sensor-layer) | [Pointcloud layer](#pointcloud-layer) | [Slicer](#slicer) | [Pathplanner](#pathplanner) |[Hardware layer](#hardware-layer) |
+| [Sensor layer](#sensor-layer) | [Pointcloud layer](#pointcloud-layer) | [Filtering and Extraction](#filtering-and-extraction) | [Pathplanner](#pathplanner) |[Hardware layer](#hardware-layer) |
 | --- | --- | --- | --- | --- |
 | Kinect 1 | PCL_capturing | ROS cpp program | ROS cpp program | SCARA moveit |
 | Asus Xtion | 
@@ -40,7 +40,7 @@ The software will be written in a cpp programm and uses the [Pointcloud library]
 
 ![](http://www.pointclouds.org/assets/images/contents/logos/pointcloudlibrary_logo.png)
 
-## Slicer
+## Filtering and extraction
 
 On the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#how-b%C3%A9zier-works) github is good example of the principle we want to use in this project.
 
