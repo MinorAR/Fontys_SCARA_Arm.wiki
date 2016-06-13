@@ -16,16 +16,22 @@ The program is within a for loop to execute the steps four times (on different p
 Steps in for loop:
 
 1. Move to goal position with Moveit signal.
+  * For move is a pose needed which contains xyz data and xyzw (quaternion) orientation data.
 
-2. Capture pointcloud
+2. Capture pointcloud.
+  * Here is one pointcloud message on the input topic captured to a pointxyz variable.
 
-3. Rough pass through filter
+3. Rough pass through filter.
+  * This filters the points that a laying to far from the camera to be part of the workspace.
 
 4. Transform pointcloud by transform from camera.
+  * The poincloud is transformed here with target frame /world, so that all pointclouds are positions relative to the world.
 
 5. Merge pointclouds.
+  * Here are the pointclouds points added to one pointcloud.
 
 6. Publish pointcloud to pointcloud_captured topic.
+  * The merged pointcloud is published to the output.
 
 The result of a scan is like the following image:
 
