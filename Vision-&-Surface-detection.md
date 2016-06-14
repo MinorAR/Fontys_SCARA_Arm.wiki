@@ -40,18 +40,6 @@ The software will be written in a cpp programm and uses the [Pointcloud library]
 
 ![](http://www.pointclouds.org/assets/images/contents/logos/pointcloudlibrary_logo.png)
 
-## Alternative
-
-On the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#how-b%C3%A9zier-works) github is good example of the principle of surface following.
-
-![](https://github.com/ros-industrial-consortium/bezier/blob/indigo-devel/bezier_library/doc/mesh_slicing.png)
-[source](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#3-number-of-slices)
-
-Also on the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#4-mesh-normals) github is a nice example.
-
-![](https://github.com/ros-industrial-consortium/bezier/blob/indigo-devel/bezier_library/doc/mesh_normals.jpg)
-[source](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#4-mesh-normals)
-
 ## Hardware layer
 
 For controlling the hardware, see the hardware control documentation on this wiki.
@@ -124,6 +112,18 @@ Score 1-5
 The camera can be mounted on two different positions. One is somewhere on the frame (fixed position) and the other is on the SCARA arm (moveable position). To be able to see the whole object we need to mount the camera onto the SCARA arm. Then we can move the camera around the object and map the all surfaces. As you can see in the picture below, we cant see the whole object if the camera is at a fixed position.
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Blindspots_Vision.png)
+
+## Alternative
+
+On the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#how-b%C3%A9zier-works) github is good example of the principle of surface following.
+
+![](https://github.com/ros-industrial-consortium/bezier/blob/indigo-devel/bezier_library/doc/mesh_slicing.png)
+[source](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#3-number-of-slices)
+
+Also on the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#4-mesh-normals) github is a nice example.
+
+![](https://github.com/ros-industrial-consortium/bezier/blob/indigo-devel/bezier_library/doc/mesh_normals.jpg)
+[source](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#4-mesh-normals)
 
 
 
