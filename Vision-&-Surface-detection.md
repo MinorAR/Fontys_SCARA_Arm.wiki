@@ -46,7 +46,6 @@ On the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-
 
 ![](https://github.com/ros-industrial-consortium/bezier/blob/indigo-devel/bezier_library/doc/mesh_slicing.png)
 [source](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#3-number-of-slices)
-## Pathplanner
 
 Also on the [Bezier](https://github.com/ros-industrial-consortium/bezier/tree/indigo-devel/bezier_library/doc#4-mesh-normals) github is a nice example.
 
