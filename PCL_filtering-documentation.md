@@ -16,9 +16,20 @@ After the PCL_capturing the pointcloud will be filtered, this is necessary to fi
 
 # Global flowchart
 1. Subscribe to topic and wait for PCL_capturing is finished.
+  * It uses a boolean from the ros parameter server, if capturing is finished it sets the boolean to true and the filtering node knows then it can start.
 2. Pass through filter.
+  * This filters points between the given input, points that lay outside these parameters it will remove.
 3. Statistical outlier removal filter.
+  * From a pointcloud scan you will have some noise on the pointcloud. what this filter does, it computes the mean distance from a point to all its neighbors. By assuming that the resulted distribution is Gaussian with a mean and a standard deviation, all points whose mean distances are outside an interval defined by the global distances mean and standard deviation can be considered as outliers and trimmed from the dataset.
+
+  * Here a example video on youtube:
+
+  * [![Removing outliers from noisy data](http://img.youtube.com/vi/RjQPp2_GRnI/0.jpg)](https://youtu.be/RjQPp2_GRnI)
+
 4. voxel grid filter.
+  * This filter down samples the pointcloud for faster processing.
+  * [![Downsampling a point cloud using voxel grids](http://img.youtube.com/vi/YHR6_OIxtFI/0.jpg)](https://youtu.be/YHR6_OIxtFI)
+
 5. publish pointcloud. 
 
 After the filtering you should see a difference between the captured pointcloud and the filtered pointcloud.
