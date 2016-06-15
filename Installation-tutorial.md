@@ -62,3 +62,13 @@ Replace USER with your username, log out and log in to make this effective!
 
 ## To be able to edit the code on the Arduino
 [Install rosserial for the Arduino IDE](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
+
+## Running the software on hardware
+
+`$ roslaunch roslaunch scara_setup_bringup scara_setup.launch`
+
+## Running the software in simulation (Gazebo)
+
+`$ roslaunch roslaunch scara_setup_bringup scara_setup.launch sim:=true`
+
+
