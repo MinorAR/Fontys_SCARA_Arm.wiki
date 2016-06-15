@@ -68,7 +68,7 @@ After some discussion the second option was chosen for our project. This is the 
 ### The object
 With this choice we needed to place our object against the wall. This way the system can touch the whole surface fitted within the specified range.
 
-CAD model of the frame structure:
+CAD model of the concept frame structure:
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/foto%20frame%20cad.png)
 
