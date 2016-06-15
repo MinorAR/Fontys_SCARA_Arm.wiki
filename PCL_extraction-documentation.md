@@ -38,6 +38,8 @@ After the extraction the visualization it looks like this image:
 
 ![PCL_extraction](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Screenshot%20from%202016-06-09%2013:09:58.png)
 
+https://youtu.be/qt8gyrhfzMg
+
 # Code breakdown
 
 First the workspace position and resolution is set.
