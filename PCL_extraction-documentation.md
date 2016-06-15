@@ -34,11 +34,10 @@ The extraction algorithm works as follows:
 
 6. when the for loops are finised the node wil wait for ros to shut it down.
 
-After the extraction the visualization it looks like this image:
+After the extraction the visualization it looks like this image and a small video:
 
 ![PCL_extraction](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/Screenshot%20from%202016-06-09%2013:09:58.png)
-
-https://youtu.be/qt8gyrhfzMg
+[![pcl extraction - Fontys scara arm project ](http://img.youtube.com/vi/qt8gyrhfzMg/0.jpg)](https://youtu.be/qt8gyrhfzMg)
 
 # Code breakdown
 
