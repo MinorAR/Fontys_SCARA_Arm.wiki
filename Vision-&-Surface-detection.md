@@ -7,8 +7,6 @@
 - [Hardware abstraction model](#hardware-abstraction-model)
   - [Sensor layer](#sensor-layer)
   - [Pointcloud layer](#pointcloud-layer)
-  - [Slicer](#slicer)
-  - [Pathplanner](#pathplanner)
   - [Hardware layer](#hardware-layer)
 - [Comparison 3D sensor](#comparison-3d-sensor)
   - [Comparison scoring table](#comparison-scoring-table)
@@ -17,6 +15,7 @@
   - [Stereolabs ZED](#stereolabs-zed)
 - [3D sensor placing](#3d-sensor-placing)
   - [on the arm or on the frame?](#on-the-arm-or-on-the-frame)
+  - [Alternative](#alternative)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

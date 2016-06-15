@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Introduction](#introduction)
+  - [Crushing and hitting](#crushing-and-hitting)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/header.png)
 # Introduction
 In this part we’re going to look at the safety requirements that will be needed to make sure there will be a minimal chance of dangerous situations or injuries. The safety requirements will be evaluated based on the Fontys EHSR check which is created together with PILZ. 

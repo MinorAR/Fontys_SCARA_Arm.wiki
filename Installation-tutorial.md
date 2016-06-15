@@ -10,6 +10,8 @@
 - [Install dynamixel_hr](#install-dynamixel_hr)
 - [Add yourself to the dialout group](#add-yourself-to-the-dialout-group)
 - [To be able to edit the code on the Arduino](#to-be-able-to-edit-the-code-on-the-arduino)
+- [Running the software on hardware](#running-the-software-on-hardware)
+- [Running the software in simulation (Gazebo)](#running-the-software-in-simulation-gazebo)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
