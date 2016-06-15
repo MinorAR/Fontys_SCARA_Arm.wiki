@@ -34,7 +34,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Introduction
-This project is a project within the minor Adaptive Robotics for the Fontys university of applied sciences engineering department in Eindhoven (the Netherlands) as part of the Composite Automation System (C.A.S.)
+This project is within the minor Adaptive Robotics for the Fontys university of applied sciences engineering department in Eindhoven (the Netherlands) as part of the Composite Automation System (C.A.S.)
 
 For the software in ROS are several projects found which have a overlap with this project such as [Scan n plan](http://rosindustrial.org/scan-n-plan/) and [Bezier](https://github.com/ros-industrial-consortium/bezier).
 From the [Scan n plan](http://rosindustrial.org/scan-n-plan/) website there are a few images which is also applicable for this adaptive robotics project:
