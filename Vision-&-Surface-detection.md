@@ -24,6 +24,8 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 
 # Hardware abstraction model
 
+For the hardware abstraction model of the vision part of the project, the following parts are used:
+
 | [Sensor layer](#sensor-layer) | [Pointcloud layer](#pointcloud-layer) | [Filtering](#filtering) | [Extraction](#extraction) |[Hardware layer](#hardware-layer) |
 | --- | --- | --- | --- | --- |
 | Kinect 1 | [PCL_capturing](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_capturing-documentation) | [PCL_filtering](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_filtering-documentation) | [PCL_extraction](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_extraction-documentation) | SCARA moveit |
