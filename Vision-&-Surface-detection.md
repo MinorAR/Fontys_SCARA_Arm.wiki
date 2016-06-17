@@ -28,7 +28,7 @@ For the hardware abstraction model of the vision part of the project, the follow
 
 | [Sensor layer](#sensor-layer) | [Pointcloud layer](#pointcloud-layer) | [Filtering](#filtering) | [Extraction](#extraction) |[Hardware layer](#hardware-layer) |
 | --- | --- | --- | --- | --- |
-| Kinect 1 | [PCL_capturing](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_capturing-documentation) | [PCL_filtering](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_filtering-documentation) | [PCL_extraction](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_extraction-documentation) | SCARA moveit |
+| Kinect 1 | [PCL_capturing](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_capturing-documentation) | [PCL_filtering](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_filtering-documentation) | [PCL_extraction](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_extraction-documentation) | [SCARA moveit](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/Hardware-control-system-design)|
 | Asus Xtion | 
 
 ## Sensor layer
