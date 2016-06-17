@@ -26,16 +26,16 @@ For this project is a 3D vision sensor needed to generate a pointcloud that is n
 
 | [Sensor layer](#sensor-layer) | [Pointcloud layer](#pointcloud-layer) | [Filtering](#filtering) | [Extraction](#extraction) |[Hardware layer](#hardware-layer) |
 | --- | --- | --- | --- | --- |
-| Kinect 1 | PCL_capturing | PCL_filtering | PCL_extraction | SCARA moveit |
+| Kinect 1 | [PCL_capturing](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_capturing-documentation) | [PCL_filtering](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_filtering-documentation) | [PCL_extraction](https://github.com/MinorAR/Fontys_SCARA_Arm/wiki/PCL_extraction-documentation) | SCARA moveit |
 | Asus Xtion | 
 
 ## Sensor layer
 
-For the modularity of the system there is a seperate sensor layer so the that a kinect 1 or xtion can be used.
+For the modularity of the system there is a seperate sensor layer so the that a kinect 1, xtion or any other ROS compatible vision sensor for pointclouds can be used.
 
 ## Pointcloud layer
 
-The software will be written in a cpp programm and uses the [Pointcloud library](http://docs.pointclouds.org/1.0.1/index.html)
+The software will be written in a cpp programm and uses the [Pointcloud library](http://docs.pointclouds.org/1.0.1/index.html) and uses the publish and subscribe of ROS.
 
 ![](http://www.pointclouds.org/assets/images/contents/logos/pointcloudlibrary_logo.png)
 
