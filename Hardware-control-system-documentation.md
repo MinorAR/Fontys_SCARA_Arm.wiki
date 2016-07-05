@@ -10,11 +10,11 @@
 
 # Architecture of the control system
 
-The control software of CAS is based on Robot Operating System (ROS). This creates the opportunity to divide the control software in clearly separated layers. An overview of the architecture&#39;s layers can be found in Figure 1. A detailed description of the layers and their interfacing with neighbouring layers is given in the next sections. A short overview of the layers responsibilities is given in Table 1.
+The control software of CAS is based on Robot Operating System (ROS). This creates the opportunity to divide the control software in clearly separated layers. An overview of the architecture&#39;s layers can be found in Figure 1. A detailed description of the layers and their interfacing with neighbouring layers is given in the next sections. A short overview of the layers responsibilities is given in table 1.
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/ArchitectureOverview.PNG)
 
-Figure 1: Architecture layers
+_Figure 1: Architecture layers_
 
 | Layer | Responsibility |
 | --- | --- |
@@ -24,7 +24,7 @@ Figure 1: Architecture layers
 | Firmware | Communication with actuators and low level control |
 | Graphical User Interface | Allow the user to control the robot&#39;s state |
 
-Table 1: Layer responsibilities
+_Table 1: Layer responsibilities_
 
 ## Motion planning layer
 
@@ -50,11 +50,11 @@ The graphical user interface is used to control the highest level of the robot&#
 
 # Implementation of the architecture
 
-Because the software is based on ROS, we can already reuse a lot of software from the ROS community. An overview of the modules used in the control system can be found in Figure 2. Existing ROS modules are marked in green and custom modules are marked in red. The modules below (and including) the hardware abstraction layer can be replaced with a simulation environment (Gazebo) to allow for validation of the control system without the need for the hardware.
+Because the software is based on ROS, we can already reuse a lot of software from the ROS community. An overview of the modules used in the control system can be found in figure 2. Existing ROS modules are marked in green and custom modules are marked in red. The modules below (and including) the hardware abstraction layer can be replaced with a simulation environment (Gazebo) to allow for validation of the control system without the need for the hardware.
 
 ![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/ControlModuleOverview.png)
 
-Figure 2: Module overview of the CAS control system
+_Figure 2: Module overview of the CAS control system_
 
 ## Implementation of the motion planning layer
 
@@ -111,10 +111,10 @@ Table 2: Position control values
 | _Position range_ | -2.62 (CW) | 2.62 (CCW) | radians |
 | _Conversion (rad – reg)_ | reg = round(rad / 0.00511) + 512 |
 | _Conversion (reg – rad)_ | rad = (reg – 512) \* 0.00511 | radians |
-| _Dynamixel MX-64_ | _Min_ | _Max_ | _Units_ |
+| _**Dynamixel MX-64**_ | _**Min**_ | _**Max**_ | _**Units**_ |
 | _Position range_ | 0 | 4095 |   |
 | _Position range_ | -3.14 (CW) | 3.14 (CCW) | radians |
-| _Conversion (rad – reg)_ | reg = round(rad / 0.00153) + 2048 |   |
+| _Conversion (rad – reg)_ | reg = round(rad / 0.00153) + 2048 |
 | _Conversion (reg – rad)_ | rad = (reg – 2048) \* 0.00153 | radians |
 
 ### Velocity based position control
@@ -130,7 +130,7 @@ Table 3: Velocity control values
 | _Conversion (rad/s – reg)_ | reg = round(rad / 0.01194) (for CCW, for CW add 1024) |
 | _Conversion (reg – rad/s)_ | rad = (reg – 1024) \* 0.00153 (for CW) | radians/s |
 | _Conversion (reg – rad/s)_ | rad = reg \* 0.00153 (for CCW) | radians/s |
-| _Dynamixel MX-64_ | _Min_ | _Max_ | _Units_ |
+| _**Dynamixel MX-64**_ | _**Min**_ | _**Max**_ | _**Units**_ |
 | _Velocity range_ | 0 | 1023 |   |
 | _Velocity range_ | 0 | 12.21 | radians/s |
 | _Conversion (rad/s – reg)_ | reg = round(rad / 0.01194) (for CCW, for CW add 1024) |
@@ -201,7 +201,7 @@ For more information on the software used in this project please see the followi
 
 - [MoveIt general](http://moveit.ros.org/)
 - [Architecture](http://moveit.ros.org/documentation/concepts/)
-- [Setting up a new robot](hhttp://docs.ros.org/indigo/api/moveit_setup_assistant/html/doc/tutorial.html)
+- [Setting up a new robot](http://docs.ros.org/indigo/api/moveit_setup_assistant/html/doc/tutorial.html)
 - [Setting up controllers](http://docs.ros.org/indigo/api/pr2_moveit_tutorials/html/planning/src/doc/controller_configuration.html)
 - [Setting up TRAC-IK](https://bitbucket.org/traclabs/trac_ik/src/HEAD/trac_ik_kinematics_plugin/)
 
