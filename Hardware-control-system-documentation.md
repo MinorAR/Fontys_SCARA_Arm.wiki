@@ -12,7 +12,7 @@
 
 The control software of CAS is based on Robot Operating System (ROS). This creates the opportunity to divide the control software in clearly separated layers. An overview of the architecture&#39;s layers can be found in Figure 1. A detailed description of the layers and their interfacing with neighbouring layers is given in the next sections. A short overview of the layers responsibilities is given in Table 1.
 
-![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/ArchitectureOverview.png)
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/ArchitectureOverview.PNG)
 
 Figure 1: Architecture layers
 
