@@ -8,15 +8,11 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Introduction
-
-During the project phase of the minor adaptive robotics, a control system was built for the Composite Automation System (CAS). CAS is a 5 Degrees Of Freedom (DOF) robot based of a 3 DOF Selective Compliance Articulated Robot Arm (SCARA) arm, a lift, and an additional servo to control effector rotation. When developing the control system the team attempted to implement hardware abstraction and modularity across the system to ensure large parts of the software (and hardware) can be reused in other projects.
-
 # Architecture of the control system
 
 The control software of CAS is based on Robot Operating System (ROS). This creates the opportunity to divide the control software in clearly separated layers. An overview of the architecture&#39;s layers can be found in Figure 1. A detailed description of the layers and their interfacing with neighbouring layers is given in the next sections. A short overview of the layers responsibilities is given in Table 1.
 
-INSERT LAYER OVERVIEW HERE
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/ArchitectureOverview.png)
 
 Figure 1: Architecture layers
 
@@ -32,9 +28,9 @@ Table 1: Layer responsibilities
 
 ## Motion planning layer
 
-The motion planning layer is used to perform high level control of the robot. The motion planning layer is based on MoveIt, which task it is to process effector pose requests (or series of poses) and turn them into motion plans for the robot&#39;s joints. Other applications can request MoveIt to create motion plans over a ROS action interface or service calls (the _PlanPath_ service). Besides the request for the creation of motion plans, MoveIt can also be requested to execute those motion plans (using the _ExecutePath_ service). Each motion plan consists of a series of timecoded joint positions, which are sent to the motion control layer. This is done over a _JointTrajectoryAction_ interface. MoveIt depends on an inverse kinematic plugin to calculate the joint positions (in this case TRAC-IK). Interfacing to these inverse kinematic plugins is standardized within MoveIt, so these plugins can be replaced with ease. TRAC-IK was selected because it works better with parallel joints, and results in a more stable system.
+The motion planning layer is used to perform high level control of the robot. The motion planning layer is based on MoveIt, which task it is to process effector pose requests (or series of effector poses) and turn them into motion plans for the robot&#39;s joints. Other applications can request _move\_group_ (the main node of MoveIt) to create motion plans over a ROS action interface or service calls (the _PlanPath_ service). Besides the request for the creation of motion plans, MoveIt can also be requested to execute those motion plans (using the _ExecutePath_ service). Each motion plan consists of a series of timecoded joint positions, which are sent to the motion control layer. This is done over a _JointTrajectoryAction_ interface. MoveIt depends on an inverse kinematic plugin to calculate the joint positions (in this case TRAC-IK). Interfacing to these inverse kinematic plugins is standardized within MoveIt, so these plugins can be replaced with ease. TRAC-IK was selected because it works better with parallel joints, and results in a more stable system.
 
-MoveIt is configured using the robot&#39;s URDF model and a configuration wizard. With the configuration wizard the complete robot can be separated in groups of joints (called _MoveGroups_) which can be controlled separately (for example when a robot has two arms). This wizard also generates self-collision data, which is used to speed up the collision checking that is built into the motion planning. The collision checking is done to prevent the robot from hitting itself or its surroundings. Information about the robot&#39;s surroundings are supplied to MoveIt using point clouds, which are supplied over ROS topics. Besides running the configuration wizard, some manual configuring needs to be done to MoveIt, mainly to connect the motion planning layer to the motion control layer. More specifically: the _controllers.yaml_ file is used to tell MoveIt which type of controllers are used for which joint. Feedback from the robot to MoveIt is received in two ways: via the TF tree and via the _JointStates_ topic. The TF tree is built by processing the _JointStates_ with a robot state publisher.
+MoveIt is configured using the robot&#39;s URDF model and a configuration wizard. With the configuration wizard the complete robot can be separated in groups of joints (called _MoveGroups_) which can be controlled separately (for example when a robot has two arms). This wizard also generates self-collision data, which is used to speed up the collision checking that is built into the motion planning. The collision checking is done to prevent the robot from hitting itself or its surroundings. Information about the robot&#39;s surroundings are supplied to MoveIt using point clouds, which are supplied over ROS topics. Besides running the configuration wizard, some manual configuring needs to be done to MoveIt, mainly to connect the motion planning layer to the motion control layer. More specifically: the _controllers.yaml_ file in the scara\_setup\_moveit package is used to tell MoveIt which type of controllers are used for which joint. Feedback from the robot to MoveIt is received in two ways: via the TF tree and via the _JointStates_ topic. The TF tree is built by processing the _JointStates_ with a robot state publisher.
 
 ## Motion control layer
 
@@ -46,7 +42,7 @@ The hardware abstraction layer acts like a central hub where the control signals
 
 ## Firmware layer
 
-The firmware layer comprises local PID control loops (in the case the motor and encoder are separated, the PID loops can run on the ROS PC or on embedded hardware for example) and a ROS node which communicates with the dynamixel motors. Besides that, the embedded software running on an Arduino and several propeller boards also fall under the firmware layer. The embedded software on the Arduino is connected to ROS using the ROS serial node. The firmware layer is responsible for the translation of the actuator commands which are in SI units to actual control values (for example 0 – 4096 integer values in the case of the dynamixel motors). The other way round, the firmware layer is responsible for the translation of raw encoder values to SI units which on its turn are send to the hardware abstraction layer as well. The embedded software on the Arduino is used to interface between electrical components (encoders, limit switches, etc.) and ROS.
+The firmware layer comprises of local PID control loops (in the case the motor and encoder are separated, the PID loops can run on the ROS PC or on embedded hardware for example) and a ROS node which communicates with the dynamixel motors. Besides that, the embedded software running on an Arduino and several propeller boards also fall under the firmware layer. The embedded software on the Arduino is connected to ROS using the ROS serial node. The firmware layer is responsible for the translation of the actuator commands which are in SI units to actual control values (for example 0 – 4096 integer values in the case of the dynamixel motors). The other way round, the firmware layer is responsible for the translation of raw encoder values to SI units which on its turn are send to the hardware abstraction layer as well. The embedded software on the Arduino is used to interface between electrical components (encoders, limit switches, etc.) and ROS.
 
 ## Graphical User Interface
 
@@ -54,9 +50,9 @@ The graphical user interface is used to control the highest level of the robot&#
 
 # Implementation of the architecture
 
-Because the software is based on ROS, we can already reuse a lot of software from the ROS community. An overview of the modules used in the control system can be found in **Figure 1**. Existing ROS modules are marked in green and custom modules are marked in red. The modules below (and including) the hardware abstraction layer can be replaced with a simulation environment (Gazebo) to allow for validation of the control system without the need for the hardware.
+Because the software is based on ROS, we can already reuse a lot of software from the ROS community. An overview of the modules used in the control system can be found in Figure 2. Existing ROS modules are marked in green and custom modules are marked in red. The modules below (and including) the hardware abstraction layer can be replaced with a simulation environment (Gazebo) to allow for validation of the control system without the need for the hardware.
 
-INSERT THE MODULE OVERVIEW HERE
+![](https://github.com/MinorAR/Fontys_SCARA_Arm/blob/master/img/ControlModuleOverview.png)
 
 Figure 2: Module overview of the CAS control system
 
@@ -197,20 +193,30 @@ In the hardware abstraction layer, the transmissions are hardcoded, and their ef
 
 At this moment the ROS nodes run in only two namespaces. For clarity it would be best to create a single namespace for each layer in the architecture. Also, it would be best to separate the packages better. For example, the motion control layer and the hardware abstraction layer now live in the same package.
 
-# Summary of levels
+# Further reading
 
-## Level 1
+For more information on the software used in this project please see the following sites. 
 
-This level was covered by the initial hardware abstraction assignment, and is therefore not included in this document.
+## MoveIt
 
-## Level 2 – extend an existing HWA interface
+- [MoveIt general](http://moveit.ros.org/)
+- [Architecture](http://moveit.ros.org/documentation/concepts/)
+- [Setting up a new robot](hhttp://docs.ros.org/indigo/api/moveit_setup_assistant/html/doc/tutorial.html)
+- [Setting up controllers](http://docs.ros.org/indigo/api/pr2_moveit_tutorials/html/planning/src/doc/controller_configuration.html)
+- [Setting up TRAC-IK](https://bitbucket.org/traclabs/trac_ik/src/HEAD/trac_ik_kinematics_plugin/)
 
-To reach level two in this project, MoveIt and ros\_control were used to set up a generic interface to the robot. This included research on the architectures of MoveIt and ros\_control and the implementation of these modules. An implementation based on ros\_control requires work in extending the existing modules with a custom hardware abstraction layer based upon ros\_control modules and interfaces.
+## ros\_control
 
-## Level 3 – debug an existing HWA interface
+- [ros\_control general](http://wiki.ros.org/ros_control)
+- [ros\_control wiki](https://github.com/ros-controls/ros_control/wiki)
+- [ros\_control and gazebo](http://gazebosim.org/tutorials/?tut=ros_control)
 
-After creating the hardware control layer a lot of effort was put in the debugging of the system. Namely the hardware abstraction layer itself and the MoveIt setup required a lot of tweaking to get it to work. This work mainly consisted of doing more research to the way the hardware abstraction interface was implemented in those modules in order to figure out how to use it properly.
+## HumaRobotics dynamixel library
 
-## Level 4 – build an HWA interface
+- [dynamixel_hr](https://github.com/HumaRobotics/dynamixel_hr)
+- [dynamixel_hr_ros](https://github.com/HumaRobotics/dynamixel_hr_ros) (limited functionality, but still usefull)
 
-For level four the firmware layer was built which created a generic interface to our robot&#39;s joints using standardized control signals. Because of this it is possible to clearly separate the communication with the hardware from the mechanical model and high level control of the robot.
+## Dynamixel motors
+
+- [Dynamixel AX-12](http://support.robotis.com/en/product/actuator/dynamixel/ax_series/dxl_ax_actuator.htm)
+- [Dynamixel MX-64](http://support.robotis.com/en/product/actuator/dynamixel/mx_series/mx-64.htm)
